@@ -401,3 +401,10 @@ html{scroll-padding-top:84px}
 #hore .tb:hover .ic{border-color:#C9A24A;background:#FBF4E2}
 #hore .tg>span.hm{color:#6B3FA0!important}
 .row>.card>.rt>.hd{font-weight:600}
+.row>.card .rt .hd{font-weight:600}
+.qm{margin-top:auto}
+.qm[open]{margin-top:0}
+.qm>.rt{padding-top:6px}
+.qm>.rt>.hd:first-child{margin-top:0}
+.card:has(>.rt.dk) .qm summary{color:#EBCF83}
+.row:has(.qm[open]){align-items:flex-start}
