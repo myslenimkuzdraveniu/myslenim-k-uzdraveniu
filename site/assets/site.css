@@ -372,7 +372,7 @@ html{scroll-padding-top:84px}
 .hdl{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
 .hdl .lg{width:150px!important;height:150px!important}
 .hdn{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:clamp(17px,3.2vw,44px);letter-spacing:.2em;text-transform:uppercase;color:#3D1656;line-height:1.25;padding-left:.2em}
-.hds{position:sticky;top:0;z-index:40;background:rgba(248,245,252,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(61,22,86,.08);margin-bottom:18px}
+.hds{position:sticky;top:0;z-index:40;background:#3D1656;box-shadow:0 10px 24px -14px rgba(61,22,86,.55);margin-bottom:22px}
 .hd0{position:relative;display:flex;align-items:center;justify-content:center;padding-top:10px;padding-bottom:10px}
 .hd0 .dn{justify-content:center}
 @media (max-width:860px){.hdl .lg{width:108px!important;height:108px!important}.hdt{padding-top:16px}.hd0{padding-top:8px;padding-bottom:8px}html{scroll-padding-top:72px}}
@@ -382,3 +382,15 @@ html{scroll-padding-top:84px}
 @keyframes lgs{0%{background-position:150% 0}45%,100%{background-position:-50% 0}}
 @media (max-width:860px){.hdn{font-size:clamp(13px,4.5vw,28px);letter-spacing:.08em;padding-left:.08em;white-space:nowrap}}
 @media (prefers-reduced-motion:reduce){.lgw::after{animation:none}}
+.hdt{padding-bottom:20px}
+.hdl{gap:14px}
+.hdl::after{content:"";display:block;width:min(240px,60%);height:9px;margin-top:2px;background:linear-gradient(#C9A24A,#C9A24A) left center/calc(50% - 14px) 1px no-repeat,linear-gradient(#C9A24A,#C9A24A) right center/calc(50% - 14px) 1px no-repeat,radial-gradient(circle,#C9A24A 3px,rgba(201,162,74,0) 3.6px) center/9px 9px no-repeat}
+.hd0{padding-top:6px;padding-bottom:6px}
+.hd0 .dn{gap:4px 10px!important;font-size:14px!important;letter-spacing:.14em;text-transform:uppercase}
+.hd0 .dn .nv{color:#F1E9F8;padding:0 20px;position:relative;background:none}
+.hd0 .dn .nv::after{content:"";position:absolute;left:20px;right:20px;bottom:8px;height:1px;background:#C9A24A;transform:scaleX(0);transition:transform .3s ease}
+.hd0 .dn .nv:hover,.hd0 .dn .nv:focus-visible{background:none;color:#EBCF83}
+.hd0 .dn .nv:hover::after,.hd0 .dn .nv[aria-current]::after{transform:scaleX(1)}
+.hd0 .dn .nv[aria-current],.hd0 .dn .nv[aria-current]:hover{background:none;color:#EBCF83;font-weight:600}
+.hds .mm summary{background:#C9A24A;color:#3D1656;min-height:44px}
+.hds .mm[open] summary{background:#EBCF83}
