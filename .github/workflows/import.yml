@@ -1,0 +1,28 @@
+name: Import verified website sources
+on:
+  push:
+    branches: [import-web]
+    paths: ['.github/workflows/import.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify the archive and commit its sources
+        shell: bash
+        run: |
+          set -euo pipefail
+          archive="$RUNNER_TEMP/website.zip"
+          cp Myslenim-k-uzdraveniu-GitHub.zip "$archive"
+          echo "7cbf8be6797b00952c60449f95c313f15c61215230e58e19a9dcb3792d94ad39  $archive" | sha256sum --check
+          git switch main
+          test ! -e site
+          test ! -e scripts
+          unzip -q "$archive" 'site/*' 'scripts/*'
+          git add -- site scripts
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Add audited website sources and preview builder'
+          git push origin HEAD:main
