@@ -371,8 +371,14 @@ html{scroll-padding-top:84px}
 .hdt{display:flex;justify-content:center;padding-top:22px;padding-bottom:6px}
 .hdl{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
 .hdl .lg{width:112px!important;height:112px!important}
-.hdn{font-family:'Playfair Display',Georgia,serif;font-size:clamp(15px,1.7vw,22px);letter-spacing:.24em;text-transform:uppercase;color:#3D1656;line-height:1.3;padding-left:.24em}
+.hdn{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:clamp(17px,2.5vw,34px);letter-spacing:.2em;text-transform:uppercase;color:#3D1656;line-height:1.25;padding-left:.2em}
 .hds{position:sticky;top:0;z-index:40;background:rgba(248,245,252,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(61,22,86,.08);margin-bottom:18px}
 .hd0{position:relative;display:flex;align-items:center;justify-content:center;padding-top:10px;padding-bottom:10px}
 .hd0 .dn{justify-content:center}
 @media (max-width:860px){.hdl .lg{width:84px!important;height:84px!important}.hdt{padding-top:16px}.hd0{padding-top:8px;padding-bottom:8px}html{scroll-padding-top:72px}}
+.lgw{position:relative;display:block;line-height:0}
+.lgw::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,rgba(201,162,74,0) 38%,#C9A24A 47%,#F3DFA6 50%,#C9A24A 53%,rgba(201,162,74,0) 62%) no-repeat;background-size:300% 100%;background-position:150% 0;-webkit-mask:url(logo-fialove.svg) center/contain no-repeat;mask:url(logo-fialove.svg) center/contain no-repeat;animation:lgs 6s ease-in-out 1s infinite}
+.hdl:hover .lgw::after{animation-duration:1.6s;animation-delay:0s}
+@keyframes lgs{0%{background-position:150% 0}45%,100%{background-position:-50% 0}}
+@media (max-width:860px){.hdn{font-size:clamp(13px,4.1vw,26px);letter-spacing:.08em;padding-left:.08em;white-space:nowrap}}
+@media (prefers-reduced-motion:reduce){.lgw::after{animation:none}}
