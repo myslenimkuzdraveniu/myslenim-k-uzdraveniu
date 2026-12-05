@@ -1,0 +1,75 @@
+name: GitHub Pages preview
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: pages
+        uses: actions/configure-pages@v5
+      - name: Build preview
+        env:
+          PAGES_URL: ${{ steps.pages.outputs.base_url }}
+        run: python3 scripts/build_preview.py "$PAGES_URL" _site
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
+      - name: Verify published HTML, images, styles and error page
+        env:
+          PAGES_URL: ${{ steps.deploy.outputs.page_url }}
+        run: |
+          python3 - <<'PY'
+          from concurrent.futures import ThreadPoolExecutor
+          from pathlib import Path
+          from time import sleep
+          from urllib.error import HTTPError, URLError
+          from urllib.parse import urlsplit
+          from urllib.request import urlopen
+          import os
+
+          base = os.environ['PAGES_URL'].rstrip('/') + '/'
+          root = Path('_site')
+          assert urlsplit(base).hostname == 'myslenimkuzdraveniu.github.io'
+          def verify(item):
+              route, status, expected = item
+              for attempt in range(5):
+                  try:
+                      try:
+                          response = urlopen(base + route, timeout=20)
+                      except HTTPError as error:
+                          response = error
+                      with response:
+                          assert response.getcode() == status, (route, response.getcode())
+                          assert urlsplit(response.geturl()).hostname == urlsplit(base).hostname, route
+                          assert response.read() == expected, route
+                      return
+                  except (AssertionError, URLError, TimeoutError):
+                      if attempt == 4:
+                          raise
+                      sleep(5)
+
+          checks = []
+          for file in sorted(root.rglob('*')):
+              if file.is_file() and not file.name.startswith('.'):
+                  route = file.relative_to(root).as_posix().removesuffix('index.html')
+                  checks.append((route, 200, file.read_bytes()))
+          checks.append(('kontrola/neexistujuca-stranka/', 404, (root / '404.html').read_bytes()))
+          with ThreadPoolExecutor(max_workers=4) as pool:
+              list(pool.map(verify, checks))
+          print(f'Overených {len(checks)} verejných adries na {base}')
+          PY
