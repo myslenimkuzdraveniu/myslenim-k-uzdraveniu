@@ -370,12 +370,12 @@ a.kc:hover .kg{opacity:1;transform:translateX(4px)}
 html{scroll-padding-top:84px}
 .hdt{display:flex;justify-content:center;padding-top:22px;padding-bottom:6px}
 .hdl{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
-.hdl .lg{width:150px!important;height:150px!important}
+.hdl .lg{width:172px!important;height:172px!important}
 .hdn{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:clamp(17px,3.2vw,44px);letter-spacing:.2em;text-transform:uppercase;color:#3D1656;line-height:1.25;padding-left:.2em}
 .hds{position:sticky;top:0;z-index:40;background:#3D1656;box-shadow:0 10px 24px -14px rgba(61,22,86,.55);margin-bottom:22px}
 .hd0{position:relative;display:flex;align-items:center;justify-content:center;padding-top:10px;padding-bottom:10px}
 .hd0 .dn{justify-content:center}
-@media (max-width:860px){.hdl .lg{width:108px!important;height:108px!important}.hdt{padding-top:16px}.hd0{padding-top:8px;padding-bottom:8px}html{scroll-padding-top:72px}}
+@media (max-width:860px){.hdl .lg{width:122px!important;height:122px!important}.hdt{padding-top:16px}.hd0{padding-top:8px;padding-bottom:8px}html{scroll-padding-top:72px}}
 .lgw{position:relative;display:block;line-height:0}
 .lgw::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,rgba(201,162,74,0) 38%,#C9A24A 47%,#F3DFA6 50%,#C9A24A 53%,rgba(201,162,74,0) 62%) no-repeat;background-size:300% 100%;background-position:150% 0;-webkit-mask:url(logo-fialove.svg) center/contain no-repeat;mask:url(logo-fialove.svg) center/contain no-repeat;animation:lgs 6s ease-in-out 1s infinite}
 .hdl:hover .lgw::after{animation-duration:1.6s;animation-delay:0s}
