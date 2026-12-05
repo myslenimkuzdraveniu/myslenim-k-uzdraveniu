@@ -1,4 +1,4 @@
-name: GitHub Pages preview
+name: Deploy and verify website
 on:
   push:
     branches: [main]
@@ -20,7 +20,24 @@ jobs:
       - uses: actions/checkout@v4
       - id: pages
         uses: actions/configure-pages@v5
-      - name: Build preview
+      - name: Test production build before publishing
+        run: |
+          python3 scripts/build_preview.py https://myslenimkuzdraveniu.sk "$RUNNER_TEMP/production-check"
+          python3 - <<'PY'
+          from pathlib import Path
+          from xml.etree import ElementTree
+          import os
+          root = Path(os.environ['RUNNER_TEMP']) / 'production-check'
+          pages = list(root.rglob('index.html'))
+          urls = ElementTree.parse(root / 'sitemap.xml').findall('.//{*}loc')
+          assert len(pages) == len(urls) == 14
+          assert all(url.text.startswith('https://myslenimkuzdraveniu.sk/') for url in urls)
+          assert all('noindex' not in page.read_text() for page in pages)
+          assert 'Disallow: /' not in (root / 'robots.txt').read_text()
+          home = (root / 'index.html').read_text()
+          assert 'VAS-KOD' not in home and home.count('<button disabled') == 2
+          PY
+      - name: Build configured Pages site
         env:
           PAGES_URL: ${{ steps.pages.outputs.base_url }}
         run: python3 scripts/build_preview.py "$PAGES_URL" _site
@@ -44,7 +61,7 @@ jobs:
 
           base = os.environ['PAGES_URL'].rstrip('/') + '/'
           root = Path('_site')
-          assert urlsplit(base).hostname == 'myslenimkuzdraveniu.github.io'
+          assert urlsplit(base).hostname in {'myslenimkuzdraveniu.github.io', 'myslenimkuzdraveniu.sk'}
           def verify(item):
               route, status, expected = item
               for attempt in range(5):
