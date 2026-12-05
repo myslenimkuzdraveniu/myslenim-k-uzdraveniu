@@ -408,3 +408,4 @@ html{scroll-padding-top:84px}
 .qm>.rt>.hd:first-child{margin-top:0}
 .card:has(>.rt.dk) .qm summary{color:#EBCF83}
 .row:has(.qm[open]){align-items:flex-start}
+.hdn{text-shadow:0 2px 2px rgba(61,22,86,.18),0 8px 18px rgba(61,22,86,.20)}
