@@ -394,3 +394,9 @@ html{scroll-padding-top:84px}
 .hd0 .dn .nv[aria-current],.hd0 .dn .nv[aria-current]:hover{background:none;color:#EBCF83;font-weight:600}
 .hds .mm summary{background:#C9A24A;color:#3D1656;min-height:44px}
 .hds .mm[open] summary{background:#EBCF83}
+#hore{background:#EFE6F8!important;color:#3D1656!important;border-bottom:1px solid #E2D4F0}
+#hore .tb{color:#3D1656}
+#hore .tb:hover,#hore .tb:focus-visible{color:#6B3FA0}
+#hore .ic{border-color:#BFA6DB;background:#fff}
+#hore .tb:hover .ic{border-color:#C9A24A;background:#FBF4E2}
+#hore .tg>span.hm{color:#6B3FA0!important}
