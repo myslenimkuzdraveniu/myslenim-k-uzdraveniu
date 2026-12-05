@@ -1,5 +1,6 @@
 """Build the site for the configured GitHub Pages hostname."""
 import argparse
+import hashlib
 import re
 from pathlib import Path
 from shutil import copytree
@@ -20,6 +21,11 @@ if (production and prefix) or (preview and prefix not in {"", "/myslenim-k-uzdra
 source = Path(__file__).resolve().parents[1] / "site"
 output = args.output
 copytree(source, output)
+# Version the shared stylesheet so browsers never keep an outdated copy.
+style_version = hashlib.sha256((output / "assets/site.css").read_bytes()).hexdigest()[:10]
+for page in output.rglob("*.html"):
+    markup = page.read_text(encoding="utf-8")
+    page.write_text(markup.replace('assets/site.css"', f'assets/site.css?v={style_version}"'), encoding="utf-8")
 for page in output.rglob("index.html"):
     markup = page.read_text(encoding="utf-8")
     if preview:
