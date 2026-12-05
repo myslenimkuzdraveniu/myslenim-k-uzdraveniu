@@ -88,5 +88,13 @@ jobs:
           checks.append(('kontrola/neexistujuca-stranka/', 404, (root / '404.html').read_bytes()))
           with ThreadPoolExecutor(max_workers=4) as pool:
               list(pool.map(verify, checks))
+          if urlsplit(base).hostname == 'myslenimkuzdraveniu.sk':
+              assert urlsplit(base).scheme == 'https', base
+              canonical = 'https://myslenimkuzdraveniu.sk/kontakt/'
+              for start in ('http://myslenimkuzdraveniu.sk', 'http://www.myslenimkuzdraveniu.sk', 'https://www.myslenimkuzdraveniu.sk'):
+                  with urlopen(start + '/kontakt/', timeout=25) as response:
+                      assert response.geturl() == canonical, (start, response.geturl())
+                      assert response.read() == (root / 'kontakt/index.html').read_bytes(), start
+                  print(f'{start}/kontakt/ → {canonical}')
           print(f'Overených {len(checks)} verejných adries na {base}')
           PY
