@@ -365,3 +365,5 @@ a.kc:hover .kg{opacity:1;transform:translateX(4px)}
   .tr { width: 300%; }
   .ss { flex-basis: 33.333333%; }
 }
+.h1l{font-size:clamp(34px,4.9vw,64px)}
+@media(min-width:700px){.h1l{white-space:nowrap}}
