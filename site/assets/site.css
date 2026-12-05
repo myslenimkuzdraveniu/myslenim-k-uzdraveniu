@@ -413,6 +413,6 @@ html{scroll-padding-top:84px}
 #hore .ic{transition:border-color .25s ease,background-color .25s ease,box-shadow .25s ease,color .25s ease}
 #hore .tb:hover,#hore .tb:focus-visible{color:#A47A1E;text-shadow:0 0 12px rgba(201,162,74,.75),0 0 2px rgba(201,162,74,.5)}
 #hore .tb:hover .ic,#hore .tb:focus-visible .ic{border-color:#C9A24A;background:#fff;color:#A47A1E;box-shadow:0 0 14px 2px rgba(201,162,74,.7)}
-.hdn{font-weight:700;font-size:clamp(17px,4vw,58px);letter-spacing:.13em;padding-left:.13em;color:#F8F5FC;-webkit-text-stroke:3px #3D1656;paint-order:stroke fill;text-shadow:none;white-space:nowrap}
+.hdn{font-weight:700;font-size:clamp(17px,4vw,58px);letter-spacing:.13em;padding-left:.13em;color:#C9A24A;-webkit-text-stroke:3px #3D1656;paint-order:stroke fill;text-shadow:none;white-space:nowrap}
 @media (max-width:860px){.hdn{font-size:clamp(14px,4.9vw,34px);letter-spacing:.06em;padding-left:.06em;-webkit-text-stroke-width:1.9px}}
-@supports not (-webkit-text-stroke:1px #000){.hdn{color:#3D1656}}
+
