@@ -400,3 +400,4 @@ html{scroll-padding-top:84px}
 #hore .ic{border-color:#BFA6DB;background:#fff}
 #hore .tb:hover .ic{border-color:#C9A24A;background:#FBF4E2}
 #hore .tg>span.hm{color:#6B3FA0!important}
+.row>.card>.rt>.hd{font-weight:600}
