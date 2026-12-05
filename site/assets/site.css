@@ -409,8 +409,7 @@ html{scroll-padding-top:84px}
 .card:has(>.rt.dk) .qm summary{color:#EBCF83}
 .row:has(.qm[open]){align-items:flex-start}
 .hdn{text-shadow:0 3px 3px rgba(61,22,86,.32),0 10px 22px rgba(61,22,86,.38)}
-#hore .tb{padding:5px 16px 5px 5px;border-radius:999px;min-height:0;transition:background-color .25s ease,box-shadow .25s ease,color .25s ease}
-#hore .tb:hover,#hore .tb:focus-visible{background:#fff;color:#3D1656;box-shadow:0 0 0 1px #C9A24A,0 6px 20px -4px rgba(201,162,74,.65)}
-#hore .tb:hover .ic{border-color:#C9A24A;background:#C9A24A;color:#3D1656}
-#hore .tg{gap:0 8px!important}
-@media (max-width:1040px){#hore .tb:has(.hm){padding:5px}}
+#hore .tb{transition:color .25s ease,text-shadow .25s ease}
+#hore .ic{transition:border-color .25s ease,background-color .25s ease,box-shadow .25s ease,color .25s ease}
+#hore .tb:hover,#hore .tb:focus-visible{color:#A47A1E;text-shadow:0 0 12px rgba(201,162,74,.75),0 0 2px rgba(201,162,74,.5)}
+#hore .tb:hover .ic,#hore .tb:focus-visible .ic{border-color:#C9A24A;background:#fff;color:#A47A1E;box-shadow:0 0 14px 2px rgba(201,162,74,.7)}
