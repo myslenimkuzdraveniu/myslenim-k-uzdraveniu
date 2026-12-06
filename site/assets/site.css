@@ -500,3 +500,4 @@ form input[type=radio],form input[type=checkbox]{width:22px;height:22px;flex:non
 @media (hover:none){.kp:hover{transform:none}}
 .hds .mm summary{background:transparent;color:#D4B25E;letter-spacing:.04em;padding:0 14px;transition:color .25s ease}
 .hds .mm summary:hover,.hds .mm[open] summary{background:transparent;color:#F0D896}
+@media (max-width:720px){.pf{width:100%!important}}
