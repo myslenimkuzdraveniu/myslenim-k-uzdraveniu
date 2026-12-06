@@ -503,3 +503,5 @@ form input[type=radio],form input[type=checkbox]{width:22px;height:22px;flex:non
 @media (max-width:720px){.pf{width:100%!important}}
 @media (max-width:980px){.pq{height:auto!important;aspect-ratio:900/1216}*:has(>.pq){max-width:440px;margin-inline:auto}}
 @media (max-width:720px){.pz{width:70%!important;max-width:220px!important}}
+@media (max-width:1040px){#hore .tg:first-child{flex:1;min-width:0}#hore .tb[href^="tel:"]{flex:1;min-width:0}#hore .tbn{flex:1;text-align:center;padding-left:10px}}
+@media (max-width:380px){#hore .tbn{padding-left:2px}}
