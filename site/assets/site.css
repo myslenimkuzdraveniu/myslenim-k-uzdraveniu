@@ -801,3 +801,10 @@ html:has(.cd2 .zx:checked){overflow:hidden}
 .hdt .hdn{font-size:clamp(30px,4.3vw,64px)!important;line-height:1.1!important;white-space:nowrap!important}
 .hdl{padding:0 clamp(130px,13vw,170px)}
 }
+@media (min-width:861px){
+.hdt{height:208px;max-width:none!important;padding-left:0!important;padding-right:0!important}
+.hdl .lgw{left:clamp(16px,2.6vw,48px)}
+.hdl .lg{width:clamp(120px,13vw,170px)!important;height:clamp(120px,13vw,170px)!important}
+.hdl{padding:0!important}
+.hdt .hdn{font-size:clamp(26px,calc((100vw - 2*(clamp(16px,2.6vw,48px) + clamp(120px,13vw,170px) + 24px))/13.4),85px)!important}
+}
