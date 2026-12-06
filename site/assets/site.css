@@ -722,3 +722,5 @@ html:has(.cd2 .zx:checked){overflow:hidden}
 .pwo b{font-weight:700;font-size:19px;line-height:1.45;color:#EBCF83}
 .pwo span{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:19px;line-height:1.45;color:#fff}
 @media(max-width:820px){.pw{border-radius:28px}.pwk{font-size:13px}.pwr{border-left:0;padding-top:28px;border-top:1px solid rgba(201,162,74,.45)}.pwl .btn{align-self:stretch}}
+
+.spt{margin:0}.spt strong{display:block;margin-bottom:4px;white-space:nowrap;letter-spacing:.02em}
