@@ -732,3 +732,6 @@ html:has(.cd2 .zx:checked){overflow:hidden}
 .kpc:hover{background:#3D1656;color:#fff}.kpc:hover svg{transform:rotate(90deg)}
 .kpc:focus-visible{outline:3px solid #C9A24A;outline-offset:3px}
 .kp .ph h3{font-size:clamp(21px,1.8vw,26px)!important;line-height:1.28!important;padding-right:clamp(0px,6vw,96px)}
+
+.akf{display:block;width:100%;max-width:420px;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:28px;margin-top:10px;box-shadow:0 30px 50px -34px rgba(61,22,86,.5)}
+@media(max-width:720px){.akf{max-width:none;aspect-ratio:4/3;object-position:center 40%}}
