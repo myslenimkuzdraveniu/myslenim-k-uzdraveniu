@@ -741,3 +741,10 @@ html:has(.cd2 .zx:checked){overflow:hidden}
 .kp .ph .eb::before{width:36px;background:#EBCF83}
 .kp .ph h3{padding-right:0}
 .kp .ph h3{max-width:none!important}
+.kp>summary.ph{padding:22px 28px 20px;gap:8px}
+.kp .ph h3{font-size:clamp(19px,1.6vw,23px)!important;line-height:1.25!important}
+.kp .ph .eb{font-size:13.5px;gap:10px}
+.kp .ph .eb::before{width:28px}
+.kp>summary .kpm{min-height:26px;font-size:12px;padding-top:6px}
+.kxg{gap:16px}
+@media (max-width:720px){.kp>summary.ph{padding:18px 20px 16px;gap:6px}.kp .ph h3{font-size:18px!important}.kxg{gap:12px}}
