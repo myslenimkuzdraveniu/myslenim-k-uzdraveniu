@@ -808,3 +808,8 @@ html:has(.cd2 .zx:checked){overflow:hidden}
 .hdl{padding:0!important}
 .hdt .hdn{font-size:clamp(26px,calc((100vw - 2*(clamp(16px,2.6vw,48px) + clamp(120px,13vw,170px) + 24px))/13.4),85px)!important}
 }
+#hore{background:#fff!important;color:#1F2F6B!important;border-bottom:0!important}
+#hore .tb,#hore .tg>span.hm{color:#1F2F6B!important;text-shadow:none!important}
+#hore .ic{border-color:#1F2F6B!important;color:#1F2F6B!important;background:transparent!important;box-shadow:none!important}
+#hore .tb:hover,#hore .tb:focus-visible,#hore .tb:active{color:#B08423!important;text-shadow:0 0 10px rgba(201,162,74,.35)!important}
+#hore .tb:hover .ic,#hore .tb:focus-visible .ic,#hore .tb:active .ic{border-color:#C9A24A!important;background:transparent!important;color:#B08423!important;box-shadow:0 0 10px rgba(201,162,74,.4)!important}
