@@ -36,9 +36,9 @@ jobs:
           assert 'Disallow: /' not in (root / 'robots.txt').read_text()
           home = (root / 'index.html').read_text()
           assert 'VAS-KOD' not in home and '<button disabled' not in home and ' inert' not in home
-          assert home.count('action="https://api.web3forms.com/submit"') == 2
-          assert home.count('name="redirect" value="https://myslenimkuzdraveniu.sk/#dakujeme"') == 2 and 'id="dakujeme"' in home
-          assert home.count('name="access_key" value="791a5907-727e-40ec-b145-5f31d2f41a55"') == 2 and 'formsubmit' not in home
+          assert home.count('action="https://api.web3forms.com/submit"') == 1
+          assert home.count('name="redirect" value="https://myslenimkuzdraveniu.sk/#dakujeme"') == 1 and 'id="dakujeme"' in home
+          assert home.count('name="access_key" value="791a5907-727e-40ec-b145-5f31d2f41a55"') == 1 and 'formsubmit' not in home
           PY
       - name: Build configured Pages site
         env:
