@@ -604,3 +604,10 @@ html:has(.hds .mm[open]){overflow:hidden}
 #hore{border-bottom-color:rgba(201,162,74,.4)}
 .hwm{color:#D4B25E}
 @media (max-width:860px){.hwm{flex:1;text-align:center;margin-right:0}}
+@media (max-width:860px){
+.hdt .hdn,.hdl::after{display:none}
+.hdl .lg{width:84px!important;height:84px!important}
+.hdt{padding-top:14px;padding-bottom:12px}
+.hwm{animation:none!important;opacity:1;font-size:clamp(14.5px,4.7vw,21px)}
+}
+@media (max-width:860px) and (max-height:520px) and (orientation:landscape){.hdl .lg{width:52px!important;height:52px!important}.hdt{padding-top:6px;padding-bottom:6px}}
