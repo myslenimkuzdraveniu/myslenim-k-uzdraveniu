@@ -767,3 +767,16 @@ html:has(.cd2 .zx:checked){overflow:hidden}
 #otazky .pm{width:32px;height:32px;font-size:18px}
 #otazky details>.rt{margin-top:8px!important;padding-bottom:6px}
 @media(max-width:720px){#otazky summary{font-size:18px!important}#otazky h2{font-size:30px!important}}
+.hds{border-top:2px solid #C9A24A!important}
+#hore{color:#D4B25E!important}
+#hore .tb,#hore .tg>span.hm{color:#D4B25E!important}
+#hore .ic{border-color:#C9A24A!important;color:#D4B25E!important;background:transparent!important}
+#hore .tb:hover,#hore .tb:focus-visible{color:#F3DFA6!important;text-shadow:0 0 12px rgba(201,162,74,.5)}
+#hore .tb:hover .ic,#hore .tb:focus-visible .ic{border-color:#F3DFA6!important;color:#F3DFA6!important;background:rgba(201,162,74,.16)!important}
+@media (min-width:861px){
+.hdt{position:relative;padding-top:14px!important;padding-bottom:14px!important;min-height:112px;box-sizing:content-box;align-items:center}
+.hdl{display:block!important;text-align:center}
+.hdl .lgw{position:absolute;left:clamp(20px,4vw,40px);top:50%;transform:translateY(-50%)}
+.hdl .lg{width:108px!important;height:108px!important}
+.hdt .hdn{display:block;font-size:clamp(30px,3.5vw,50px)!important;line-height:1.08!important;white-space:normal!important;padding:0!important}
+}
