@@ -505,3 +505,14 @@ form input[type=radio],form input[type=checkbox]{width:22px;height:22px;flex:non
 @media (max-width:720px){.pz{width:70%!important;max-width:220px!important}}
 @media (max-width:1040px){#hore .tg:first-child{flex:1;min-width:0}#hore .tb[href^="tel:"]{flex:1;min-width:0}#hore .tbn{flex:1;text-align:center;padding-left:10px}}
 @media (max-width:380px){#hore .tbn{padding-left:2px}}
+.kc{min-height:190px;gap:26px;padding:30px}
+@media (max-width:720px){
+.kc{flex-direction:row;align-items:center;justify-content:flex-start;gap:16px;min-height:0!important;padding:16px 18px;border-radius:22px}
+.kc>span:first-child{display:contents}
+.kc .ki{width:48px;height:48px}.kc .ki svg{width:22px;height:22px}
+.kc .kg{display:none}
+.kc>span:last-child{flex:1;min-width:0;gap:4px!important}
+.kc>span:last-child>span[style*="Playfair"]{font-size:20px!important;line-height:1.25!important}
+.kc .kl{font-size:11px}
+}
+@media (max-width:360px){.kc>span:last-child>span[style*="Playfair"]{font-size:17px!important}}
