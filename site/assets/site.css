@@ -603,3 +603,4 @@ html:has(.hds .mm[open]){overflow:hidden}
 .hds{border-top:1px solid rgba(201,162,74,.4)}
 #hore{border-bottom-color:rgba(201,162,74,.4)}
 .hwm{color:#D4B25E}
+@media (max-width:860px){.hwm{flex:1;text-align:center;margin-right:0}}
