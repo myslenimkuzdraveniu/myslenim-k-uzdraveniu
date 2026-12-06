@@ -795,3 +795,9 @@ html:has(.cd2 .zx:checked){overflow:hidden}
 .hd0 .dn .nv[aria-current],.hd0 .dn .nv[aria-current]:hover{color:#B08423;font-weight:700;text-shadow:0 0 12px rgba(201,162,74,.55)}
 .hd0 .dn .nv[aria-current]::after,.hd0 .dn .nv[aria-current]:hover::after{transform:scaleX(1)}
 }
+@media (min-width:861px){
+.hdt{padding-top:0!important;padding-bottom:0!important;min-height:0!important;height:156px;box-sizing:border-box!important}
+.hdl .lg{width:128px!important;height:128px!important}
+.hdt .hdn{font-size:clamp(30px,4.3vw,64px)!important;line-height:1.1!important;white-space:nowrap!important}
+.hdl{padding:0 clamp(130px,13vw,170px)}
+}
