@@ -430,3 +430,4 @@ html{scroll-padding-top:84px}
 @media (max-width:720px){.hu{border-radius:28px}.hur{right:50%;top:auto;bottom:-10%;transform:translate(50%,50%)}}
 @media (prefers-reduced-motion:reduce){.hur{animation:none}}
 @media (max-width:380px){#hore .tg{gap:0 5px!important}#hore .ic{width:26px;height:26px}#hore .tb{gap:6px;font-size:12px}#hore>.w{gap:0 8px!important}}
+.fsr .fs{width:42px;height:42px}.fsr .fs svg{width:18px;height:18px}
