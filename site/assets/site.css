@@ -554,3 +554,4 @@ a.kc.kw:active .ki{background:#C9A24A;color:#3D1656}
 .stc+.stc{border-left:1px solid #D6C2EA}
 .stc .num{font-size:clamp(76px,9.5vw,150px);line-height:.95}
 .stl{margin-top:12px;font-size:clamp(15px,1.25vw,17px);font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#3D1656;line-height:1.35}
+.pqf{position:absolute;inset:-14px;border:1.5px solid #C9A24A;border-radius:254px 254px 40px 40px;opacity:.75;pointer-events:none}
