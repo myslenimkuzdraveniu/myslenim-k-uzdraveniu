@@ -786,3 +786,12 @@ html:has(.cd2 .zx:checked){overflow:hidden}
 #hore .ic{border-color:#3D1656!important;color:#3D1656!important;background:transparent!important;box-shadow:none!important}
 #hore .tb:hover,#hore .tb:focus-visible,#hore .tb:active{color:#2A0F3D!important;text-shadow:none!important}
 #hore .tb:hover .ic,#hore .tb:focus-visible .ic,#hore .tb:active .ic{border-color:#3D1656!important;background:#3D1656!important;color:#EBCF83!important;box-shadow:none!important}
+@media (min-width:861px){
+.hds{background:rgba(248,245,252,.94)!important;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 10px 22px -18px rgba(61,22,86,.35)!important}
+.hd0 .dn .nv{color:#3D1656;font-weight:700;transition:color .25s ease,text-shadow .25s ease}
+.hd0 .dn .nv::after{height:2px;bottom:7px;background:#C9A24A;box-shadow:0 0 8px rgba(201,162,74,.75)}
+.hd0 .dn .nv:hover,.hd0 .dn .nv:focus-visible{color:#B08423;text-shadow:0 0 12px rgba(201,162,74,.45)}
+.hd0 .dn .nv:hover::after{transform:scaleX(0)}
+.hd0 .dn .nv[aria-current],.hd0 .dn .nv[aria-current]:hover{color:#B08423;font-weight:700;text-shadow:0 0 12px rgba(201,162,74,.55)}
+.hd0 .dn .nv[aria-current]::after,.hd0 .dn .nv[aria-current]:hover::after{transform:scaleX(1)}
+}
