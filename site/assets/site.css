@@ -484,3 +484,10 @@ form input[type=radio],form input[type=checkbox]{width:22px;height:22px;flex:non
 .kp:not([open]){background:#3D1656!important}
 .kp{display:block!important;border-radius:28px!important}
 @media (max-width:720px){.kp{border-radius:22px!important}}
+.kp:hover{transform:translateY(-3px);box-shadow:0 0 0 1px rgba(201,162,74,.28),0 24px 44px -30px rgba(61,22,86,.4)!important}
+.kp:hover::before{width:0}
+.kp:hover .pnn{color:transparent;-webkit-text-stroke-color:#A08A63;filter:none;transform:translateY(-50%)}
+.kp:hover .ph h3{color:#fff;text-shadow:none}
+.kp:hover .pu{background-size:0 2px}
+.kp:hover .ph .eb{color:#EBCF83;text-shadow:none}
+.kpm{transition:color .3s ease}.kp>summary:hover .kpm{color:#fff}
