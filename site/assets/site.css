@@ -549,3 +549,8 @@ a.kc.kw:active .ki{background:#C9A24A;color:#3D1656}
 }
 .kc .kl{font-weight:900;letter-spacing:.14em}
 @media (max-width:720px){.kc .kl{font-size:13px}}
+.sts{display:flex;align-items:stretch}
+.stc{flex:1 1 0;min-width:0;text-align:center;padding:4px 14px}
+.stc+.stc{border-left:1px solid #D6C2EA}
+.stc .num{font-size:clamp(76px,9.5vw,150px);line-height:.95}
+.stl{margin-top:12px;font-size:clamp(15px,1.25vw,17px);font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#3D1656;line-height:1.35}
