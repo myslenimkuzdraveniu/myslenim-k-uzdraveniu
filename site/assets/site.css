@@ -516,3 +516,21 @@ form input[type=radio],form input[type=checkbox]{width:22px;height:22px;flex:non
 .kc .kl{font-size:11px}
 }
 @media (max-width:360px){.kc>span:last-child>span[style*="Playfair"]{font-size:17px!important}}
+.kc .kl{font-weight:700;color:#3D1656}
+@media (max-width:720px){.kc .kl{font-size:12px}}
+.ksb{display:inline-flex;align-items:center;gap:8px}
+.ksb::after{content:"\2192";font-weight:400;transition:transform .25s ease}
+a.kc:hover .ksb::after{transform:translateX(4px)}
+.kc{-webkit-tap-highlight-color:rgba(201,162,74,.22)}
+a.kc:active{transform:scale(.985)}
+@media (hover:none){
+.kc .ki{position:relative}
+.kc .ki::after{content:"";position:absolute;inset:-1px;border-radius:50%;border:1.5px solid #C9A24A;opacity:0;animation:kcr 4.5s ease-out infinite}
+.kc:nth-child(2) .ki::after{animation-delay:.6s}.kc:nth-child(3) .ki::after{animation-delay:1.2s}.kc:nth-child(4) .ki::after{animation-delay:1.8s}.kc:nth-child(5) .ki::after{animation-delay:2.4s}
+.ksb::after{animation:kca 4.5s ease-in-out infinite}
+.kc:nth-child(2) .ksb::after{animation-delay:.6s}.kc:nth-child(3) .ksb::after{animation-delay:1.2s}.kc:nth-child(4) .ksb::after{animation-delay:1.8s}.kc:nth-child(5) .ksb::after{animation-delay:2.4s}
+a.kc:active{background:#3D1656;color:#fff}a.kc:active .kl,a.kc:active .ksb{color:#EBCF83}
+}
+@keyframes kcr{0%{opacity:.75;transform:scale(1)}35%{opacity:0;transform:scale(1.32)}100%{opacity:0;transform:scale(1.32)}}
+@keyframes kca{0%,60%,100%{transform:translateX(0)}75%{transform:translateX(5px)}}
+@media (prefers-reduced-motion:reduce){.kc .ki::after,.ksb::after{animation:none}}
