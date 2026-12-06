@@ -491,3 +491,10 @@ form input[type=radio],form input[type=checkbox]{width:22px;height:22px;flex:non
 .kp:hover .pu{background-size:0 2px}
 .kp:hover .ph .eb{color:#EBCF83;text-shadow:none}
 .kpm{transition:color .3s ease}.kp>summary:hover .kpm{color:#fff}
+@media (max-width:720px){
+.kp .ph h3{max-width:none}
+.kp .pnn,.kp:hover .pnn{font-size:42px;top:12px;right:18px;transform:none}
+.kp .pb{padding:16px 14px 20px}
+.kp .bx li{gap:12px;padding:12px 14px 12px 12px}
+}
+@media (hover:none){.kp:hover{transform:none}}
