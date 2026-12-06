@@ -689,6 +689,6 @@ html:has(.cd2 .zx:checked){overflow:hidden}
 .crb svg{flex:none;transition:transform .3s ease}
 .crb:hover{background:#C9A24A;color:#3D1656!important;transform:translateY(-2px);box-shadow:0 0 0 5px rgba(201,162,74,.14)}
 .crb:hover svg{transform:translateX(4px)}
-@media(min-width:861px){.cd2 h2{font-size:clamp(60px,5.9vw,88px)!important;line-height:1.04!important}.cd2 h2+p{font-size:23px!important;max-width:560px!important}}
+@media(min-width:861px){.cd2 h2{font-size:clamp(46px,4.75vw,68px)!important;line-height:1.06!important}.cd2 h2+p{font-size:21px!important;max-width:520px!important}}
 @media(max-width:720px){.sbl{display:none}.sbs{display:inline}.sb{padding:0 14px}.sa{width:38px;height:38px;margin-top:-19px}.sap{left:4px}.san{right:4px}.cgc{padding:22px}.crb{min-height:52px;padding:10px 22px;font-size:15px;text-align:left}.shn{text-align:left;align-self:flex-start}}
 .cd2 .zi img{width:100%;height:100%;max-width:1500px;object-fit:contain;border:0;border-radius:0;box-shadow:none}
