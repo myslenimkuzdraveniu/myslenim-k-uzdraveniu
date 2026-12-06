@@ -32,7 +32,7 @@ for page in output.rglob("index.html"):
         markup = markup.replace('content="index, follow, max-image-preview:large"', 'content="noindex, nofollow"')
     if preview and page.parent == output:
         # The preview host must never deliver real messages: keep its forms inactive.
-        markup = markup.replace('action="https://formsubmit.co/myslenimkuzdraveniu@gmail.com"', 'inert')
+        markup = markup.replace('action="https://api.web3forms.com/submit"', 'inert')
         markup = markup.replace('<button class="btn" type="submit"', '<button disabled class="btn" type="button"')
         markup = markup.replace('>Odoslať</button>', '>Odoslať (ukážka)</button>')
     page.write_text(markup, encoding="utf-8")
