@@ -780,3 +780,9 @@ html:has(.cd2 .zx:checked){overflow:hidden}
 .hdl .lg{width:108px!important;height:108px!important}
 .hdt .hdn{display:block;font-size:clamp(30px,3.5vw,50px)!important;line-height:1.08!important;white-space:normal!important;padding:0!important}
 }
+#hore{background:#C9A24A!important;color:#3D1656!important;border-bottom:0!important}
+#hore .tb,#hore .tg>span.hm{color:#3D1656!important;text-shadow:none!important}
+#hore .tb{font-weight:700}
+#hore .ic{border-color:#3D1656!important;color:#3D1656!important;background:transparent!important;box-shadow:none!important}
+#hore .tb:hover,#hore .tb:focus-visible,#hore .tb:active{color:#2A0F3D!important;text-shadow:none!important}
+#hore .tb:hover .ic,#hore .tb:focus-visible .ic,#hore .tb:active .ic{border-color:#3D1656!important;background:#3D1656!important;color:#EBCF83!important;box-shadow:none!important}
