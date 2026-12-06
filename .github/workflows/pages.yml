@@ -30,7 +30,7 @@ jobs:
           root = Path(os.environ['RUNNER_TEMP']) / 'production-check'
           pages = list(root.rglob('index.html'))
           urls = ElementTree.parse(root / 'sitemap.xml').findall('.//{*}loc')
-          assert len(pages) == len(urls) == 14
+          assert len(pages) == len(urls) == 15
           assert all(url.text.startswith('https://myslenimkuzdraveniu.sk/') for url in urls)
           assert all('noindex' not in page.read_text() for page in pages)
           assert 'Disallow: /' not in (root / 'robots.txt').read_text()

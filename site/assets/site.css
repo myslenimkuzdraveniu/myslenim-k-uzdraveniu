@@ -451,3 +451,15 @@ form input[type=radio],form input[type=checkbox]{width:22px;height:22px;flex:non
 .mp{display:grid;grid-template-columns:1fr 1fr;gap:4px 8px}
 .mp .nv{min-height:46px}
 }
+.pp{max-width:980px;margin:0 auto;padding:clamp(26px,4.5vw,64px)!important}
+.pp .rt>.hd{font-weight:600;font-size:clamp(22px,2.2vw,28px)}
+.pp .rt ul{margin:0 0 16px;padding-left:22px}
+.pp .rt li{margin:0 0 8px}
+.pp .rt a{text-decoration:underline}
+.ppt{overflow-x:auto;margin:0 0 20px;border:1px solid #E4D8F0;border-radius:16px}
+.ppt table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}
+.ppt th,.ppt td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid #EEE5F6}
+.ppt tr:last-child>*{border-bottom:0}
+.ppt thead th{background:#F1E9F8;color:#3D1656;font-weight:700;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.ppt tbody th{color:#3D1656;font-weight:700;width:34%;background:#FBF8FE}
+@media (max-width:720px){.ppt thead{display:none}.ppt table,.ppt tbody,.ppt tr,.ppt td,.ppt tbody th{display:block;width:auto}.ppt tr{padding:10px 0;border-bottom:1px solid #EEE5F6}.ppt tr:last-child{border-bottom:0}.ppt td,.ppt tbody th{border:0;padding:4px 14px}.ppt td:first-child{font-weight:700;color:#3D1656}}
