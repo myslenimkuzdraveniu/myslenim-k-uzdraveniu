@@ -534,3 +534,11 @@ a.kc:active{background:#3D1656;color:#fff}a.kc:active .kl,a.kc:active .ksb{color
 @keyframes kcr{0%{opacity:.75;transform:scale(1)}35%{opacity:0;transform:scale(1.32)}100%{opacity:0;transform:scale(1.32)}}
 @keyframes kca{0%,60%,100%{transform:translateX(0)}75%{transform:translateX(5px)}}
 @media (prefers-reduced-motion:reduce){.kc .ki::after,.ksb::after{animation:none}}
+@media (hover:none){
+.kc{-webkit-tap-highlight-color:transparent;transition:background-color .12s ease,color .12s ease,transform .12s ease}
+a.kc.kw:hover{background:#E2D2F1;color:#3D1656;transform:none;box-shadow:none}
+a.kc.kw:hover .kl{color:#3D1656}a.kc:hover .ksb{color:#6B3FA0}a.kc:hover .ki{background:#fff;color:#3D1656;transform:none}
+a.kc.kw:active{background:#3D1656;color:#fff;transform:scale(.985)}
+a.kc.kw:active .kl,a.kc.kw:active .ksb{color:#EBCF83}
+a.kc.kw:active .ki{background:#C9A24A;color:#3D1656}
+}
