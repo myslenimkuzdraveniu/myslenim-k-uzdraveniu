@@ -30,11 +30,11 @@ for page in output.rglob("index.html"):
     markup = page.read_text(encoding="utf-8")
     if preview:
         markup = markup.replace('content="index, follow, max-image-preview:large"', 'content="noindex, nofollow"')
-    if page.parent == output:
-        markup = markup.replace('action="https://formspree.io/f/VAS-KOD"', 'inert')
+    if preview and page.parent == output:
+        # The preview host must never deliver real messages: keep its forms inactive.
+        markup = markup.replace('action="https://formsubmit.co/myslenimkuzdraveniu@gmail.com"', 'inert')
         markup = markup.replace('<button class="btn" type="submit"', '<button disabled class="btn" type="button"')
-        label = "Odoslať (ukážka)" if preview else "Odosielanie zatiaľ nie je dostupné"
-        markup = markup.replace('>Odoslať</button>', f'>{label}</button>')
+        markup = markup.replace('>Odoslať</button>', '>Odoslať (ukážka)</button>')
     page.write_text(markup, encoding="utf-8")
 if preview:
     error_page = output / "404.html"

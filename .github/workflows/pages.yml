@@ -35,7 +35,9 @@ jobs:
           assert all('noindex' not in page.read_text() for page in pages)
           assert 'Disallow: /' not in (root / 'robots.txt').read_text()
           home = (root / 'index.html').read_text()
-          assert 'VAS-KOD' not in home and home.count('<button disabled') == 2
+          assert 'VAS-KOD' not in home and '<button disabled' not in home and ' inert' not in home
+          assert home.count('action="https://formsubmit.co/myslenimkuzdraveniu@gmail.com"') == 2
+          assert home.count('name="_next" value="https://myslenimkuzdraveniu.sk/#dakujeme"') == 2 and 'id="dakujeme"' in home
           PY
       - name: Build configured Pages site
         env:
