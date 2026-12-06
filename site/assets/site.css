@@ -439,7 +439,7 @@ html{scroll-padding-top:84px}
 form input[type=radio],form input[type=checkbox]{width:22px;height:22px;flex:none}
 .in:user-invalid{border-color:#B3261E!important}
 .mp{max-height:calc(100vh - 72px);max-height:calc(100dvh - 72px);overflow-y:auto;overscroll-behavior:contain}
-@media (max-width:420px){h2:has(>.hu){font-size:min(38px,8.6vw)!important}}
+@media (max-width:520px){h2:has(>.hu){font-size:min(58px,calc((100vw - 144px)/6))!important}h2>.hu{padding:30px 16px}}
 @media (max-width:380px){#hore .tb{min-width:34px;justify-content:center}#hore .ic{width:30px;height:30px}#hore .tg{gap:0 4px!important}}
 @media (max-width:860px) and (max-height:520px) and (orientation:landscape){
 .hdt{padding-top:8px;padding-bottom:8px}
