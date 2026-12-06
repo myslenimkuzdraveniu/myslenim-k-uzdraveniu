@@ -578,3 +578,5 @@ html:has(.hds .mm[open]){overflow:hidden}
 @media (max-width:860px) and (max-height:520px){.hds .mp .nv{min-height:44px;font-size:22px}.mpf{flex-direction:row;padding-top:16px}.mpc,.mps{flex:1;min-height:46px}}
 @keyframes hwmf{from{opacity:0}to{opacity:1}}
 @supports (animation-timeline:scroll()){@media (max-width:860px){.hwm{animation:hwmf linear both;animation-timeline:scroll(root);animation-range:200px 330px}.hds:has(.mm[open]) .hwm{animation:none;opacity:1}}}
+@media (min-width:861px) and (max-width:1023px){.hd0 .dn{gap:0!important;font-size:12.5px!important;letter-spacing:.1em;flex-wrap:nowrap!important}.hd0 .dn .nv{padding:0 11px}.hd0 .dn .nv::after{left:11px;right:11px}}
+@media (max-width:860px) and (min-height:521px) and (max-height:700px){.hds .mp .nv{min-height:50px;font-size:25px}.mpf{padding-top:16px;gap:10px}.mpc,.mps{min-height:48px}}
