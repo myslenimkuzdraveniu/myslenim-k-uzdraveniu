@@ -637,3 +637,4 @@ html:has(.hds .mm[open]){overflow:hidden}
 #hore .tb:hover .ic,#hore .tb:focus-visible .ic,#hore .tb:active .ic{border-color:#D4B25E;background:rgba(201,162,74,.14);color:#D4B25E;box-shadow:0 0 14px 2px rgba(201,162,74,.4)}
 @media (hover:none){#hore .tb:hover{color:#fff;text-shadow:none}#hore .tb:hover .ic{border-color:rgba(255,255,255,.75);background:transparent;color:#fff;box-shadow:none}#hore .tb:active{color:#D4B25E}#hore .tb:active .ic{border-color:#D4B25E;color:#D4B25E}}
 .hdl::after{display:none!important}
+.lgw::after,.hdt .lgw::after{display:none!important;animation:none!important}
