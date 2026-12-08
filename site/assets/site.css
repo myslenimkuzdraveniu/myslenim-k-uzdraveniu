@@ -814,3 +814,4 @@ html:has(.cd2 .zx:checked){overflow:hidden}
 #hore .tb:hover,#hore .tb:focus-visible,#hore .tb:active{color:#B08423!important;text-shadow:0 0 10px rgba(201,162,74,.35)!important}
 #hore .tb:hover .ic,#hore .tb:focus-visible .ic,#hore .tb:active .ic{border-color:#C9A24A!important;background:transparent!important;color:#B08423!important;box-shadow:0 0 10px rgba(201,162,74,.4)!important}
 @media (max-width:860px){.hds{border-top:1px solid rgba(201,162,74,.45)!important}}
+@media (min-width:721px){.ft .fsr{display:grid!important;grid-template-columns:repeat(3,auto);justify-content:center;gap:10px 12px!important}}
