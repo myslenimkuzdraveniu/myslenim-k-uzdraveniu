@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://myslenimkuzdraveniu.sk/sitemap.xml
+Sitemap: https://myslenimkuzdraveniu.sk/sitemap-obrazky.xml

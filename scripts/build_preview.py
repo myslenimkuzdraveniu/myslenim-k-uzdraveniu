@@ -42,3 +42,4 @@ if preview:
     error_page.write_text(markup, encoding="utf-8")
     (output / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
     (output / "sitemap.xml").unlink()
+    (output / "sitemap-obrazky.xml").unlink()
