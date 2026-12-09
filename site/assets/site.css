@@ -1042,7 +1042,7 @@ html:has(.cd2 .zx:checked){overflow:hidden}
 .hip .q{font-size:24px!important;line-height:1.35}
 .hip .eb{font-size:11.5px}
 .hip iframe{border-radius:0}
-.hip>.sec>div:last-child{margin:0 -4px}
+
 }
 /* Akadémia – list */
 .akc .rt{font-size:17px;line-height:1.75;color:#55426A}
@@ -1275,6 +1275,17 @@ html.cksv .hmb{display:none}
 .ytln a{color:#EBCF83;text-decoration:underline}
 .ytl iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 @media (max-width:420px){.ytlp{width:58px;height:58px}.ytln{font-size:12px}}
+
+
+/* O mne – certifikáty na mobile: certifikát na šírku textu, šípky pod ním */
+@media (max-width:720px){
+.cd2 .sv{padding:6px 0 64px}
+.cd2 .ss{padding:0;aspect-ratio:1.25}
+.cd2 .sa{top:auto;bottom:8px;margin-top:0;width:44px;height:44px}
+.cd2 .sa svg{width:18px;height:18px}
+.cd2 .sap{left:calc(50% - 56px)}
+.cd2 .san{right:calc(50% - 56px)}
+}
 
 /* ==DARK-AUTO-START== */
 html[data-theme="dark"] body{color:#CDBEDD;background:#1A1024}
