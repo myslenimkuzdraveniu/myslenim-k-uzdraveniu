@@ -15,6 +15,7 @@ BG = {**{k: '#221530' for k in ['FFF', 'FFFFFF']},
       **{k: '#2B1A3C' for k in ['EADFF5', 'E4D8F0', 'E2D2F1', 'E2D4F0', 'EEE5F6', 'E6DAF2', 'D6C2EA']},
       **{k: '#2A2016' for k in ['FFF8E1', 'FBF7EC', 'FBF4E2', 'F6EDD3', 'F3E9CF', 'EFE6CF']}}
 BD = {**{k: '#3A2850' for k in ['E2D2F1', 'EEE5F6', 'CFC0E0', 'D6C2EA', 'E6DAF2', 'BFA6DB', 'B9A3D4', 'E2D4F0', 'D9CCE8', 'E4D8F0', 'EADFF5', 'F1E9F8', 'FFF', 'FFFFFF']},
+      **{k: 'rgba(201,174,236,.14)' for k in ['D2BFE8']},
       **{k: 'rgba(201,162,74,.35)' for k in ['EFE6CF', 'E3D6B5', 'E3D0A0']}}
 GOLDBG = re.compile(r'background[^:]*:[^;]*#(C9A24A|EBCF83|D4B25E|F0D896|F3DFA6|D9C48A|F3DC9C)', re.I)
 HEX = re.compile(r'#([0-9A-Fa-f]{6}|[0-9A-Fa-f]{3})\b')
@@ -54,17 +55,18 @@ def rules(nodes):
             body = tinycss2.serialize(n.content)
             decls = tinycss2.parse_declaration_list(n.content, skip_comments=True, skip_whitespace=True)
             gold = bool(GOLDBG.search(body))
+            changed = False
             out = []
             for d in decls:
                 if d.type != 'declaration': continue
                 prop = d.lower_name; val = tinycss2.serialize(d.value).strip()
                 m = role(prop)
                 if not m: continue
-                if m is TXT and gold: continue
-                nv = sub(val, m)
-                if nv != val:
-                    out.append(f'{prop}:{nv}{"!important" if d.important else ""}')
-            if out: res.append(f'{pref(sel)}{{{";".join(out)}}}')
+                nv = val if (m is TXT and gold) else sub(val, m)
+                changed = changed or nv != val or prop in ('color','background','background-color','border-color','-webkit-text-stroke')
+                # aj nezmenené hodnoty kopírujeme, aby sa zachovalo poradie a priorita pravidiel
+                out.append(f'{prop}:{nv}{"!important" if d.important else ""}')
+            if out and any(HEX.search(x.split(':',1)[1]) is None or True for x in out) and changed: res.append(f'{pref(sel)}{{{";".join(out)}}}')
         elif n.type == 'at-rule' and n.lower_at_keyword in ('media', 'supports') and n.content:
             inner = rules(tinycss2.parse_rule_list(n.content, skip_comments=True, skip_whitespace=True))
             if inner: res.append(f'@{n.at_keyword} {tinycss2.serialize(n.prelude).strip()}{{{"".join(inner)}}}')
