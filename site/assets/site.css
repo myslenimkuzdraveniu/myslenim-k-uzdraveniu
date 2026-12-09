@@ -1199,6 +1199,18 @@ html[data-theme="dark"] body{background:var(--dk-bg);color:var(--dk-tx)}
 @media (max-width:720px){.hip{border-radius:28px!important}}
 
 
+/* Mobil: obrázok ako pás hore (postava/miska v strede), text pod ním */
+@media (max-width:720px){#hudba{background:#3D1656;padding-top:calc(58vw + 28px)!important}
+#hudba .hur{display:none}
+.ibg-hu{bottom:auto;height:calc(58vw + 10px);background:url(hudba-432-hz-spievajuca-misa-mobil-1400.webp) 79% 50%/cover no-repeat}
+.ibg-hu .im{visibility:hidden}
+.ibg-hu::after{background:linear-gradient(180deg,rgba(61,22,86,0) 55%,#3D1656 100%)}
+#info{padding-top:calc(56vw + 28px)!important;background:#3D1656!important}
+.ibg-cta{bottom:auto;height:calc(56vw + 10px);background:url(sila-myslienok-kurz-prace-s-mysliou-mobil-1400.webp) 100% 40%/cover no-repeat}
+.ibg-cta .im{visibility:hidden}
+.ibg-cta::after{background:linear-gradient(180deg,rgba(61,22,86,0) 55%,#3D1656 100%)}}
+
+
 /* ==DARK-AUTO-START== */
 html[data-theme="dark"] body{color:#CDBEDD;background:#1A1024}
 html[data-theme="dark"] a{color:#C9AEEC}
@@ -1635,6 +1647,7 @@ html[data-theme="dark"] .hh .hss h2 span{color:#EBCF83!important}
 html[data-theme="dark"] .hsd button{border:0;background:none}
 html[data-theme="dark"] .hsd span{border-radius:2px;background:rgba(107,63,160,.2)}
 html[data-theme="dark"] .hsd i{background:#C9A24A}
+@media (max-width:720px){html[data-theme="dark"] #hudba{background:#3D1656}html[data-theme="dark"] .ibg-hu{background:url(hudba-432-hz-spievajuca-misa-mobil-1400.webp) 79% 50%/cover no-repeat}html[data-theme="dark"] .ibg-hu::after{background:linear-gradient(180deg,rgba(61,22,86,0) 55%,#3D1656 100%)}html[data-theme="dark"] #info{background:#3D1656!important}html[data-theme="dark"] .ibg-cta{background:url(sila-myslienok-kurz-prace-s-mysliou-mobil-1400.webp) 100% 40%/cover no-repeat}html[data-theme="dark"] .ibg-cta::after{background:linear-gradient(180deg,rgba(61,22,86,0) 55%,#3D1656 100%)}}
 html[data-theme="dark"] button.fl.thm{color:inherit}
 html[data-theme="dark"] .stb{border-radius:999px;border:1px solid rgba(201,162,74,.45);background:transparent;color:inherit}
 html[data-theme="dark"] .stb:hover{border-color:#C9A24A}
@@ -2207,6 +2220,7 @@ html[data-theme="beige"] .hsd i{background:#DCC6A3}
 html[data-theme="beige"] .hsd button:focus-visible{outline:2px solid #C8AE88;outline-offset:2px;border-radius:6px}
 html[data-theme="beige"] .hip{border-radius:40px!important}
 @media (max-width:720px){html[data-theme="beige"] .hip{border-radius:28px!important}}
+@media (max-width:720px){html[data-theme="beige"] #hudba{background:#EFE5D9}html[data-theme="beige"] .ibg-hu{background:url(hudba-432-hz-spievajuca-misa-mobil-1400.webp) 79% 50%/cover no-repeat}html[data-theme="beige"] .ibg-hu::after{background:linear-gradient(180deg,rgba(239,229,217,0) 55%,#EFE5D9 100%)}html[data-theme="beige"] #info{background:#EFE5D9!important}html[data-theme="beige"] .ibg-cta{background:url(sila-myslienok-kurz-prace-s-mysliou-mobil-1400.webp) 100% 40%/cover no-repeat}html[data-theme="beige"] .ibg-cta::after{background:linear-gradient(180deg,rgba(239,229,217,0) 55%,#EFE5D9 100%)}}
 html[data-theme="beige"] button.fl.thm{color:inherit}
 html[data-theme="beige"] .stb{border-radius:999px;border:1px solid rgba(176,143,104,.45);background:transparent;color:inherit}
 html[data-theme="beige"] .stb:hover{border-color:#C8AE88}
@@ -2321,11 +2335,14 @@ html[data-theme="beige"] .ibg-gb::after{background:linear-gradient(180deg,rgba(2
 .rq.rqplay.rqvis:not(.rqhov) .rqd button[aria-current=true] i{width:0;animation:qpr var(--d) linear forwards}
 .rqd button:focus-visible{outline:2px solid #C9A24A;outline-offset:2px;border-radius:6px}
 @media (prefers-reduced-motion:reduce){.rqs{transition:none}}
+@media (max-width:720px){html[data-theme="beige"] #info{background:#E4D6C6!important}}
 /* Béžová na mobile: postava a miska v strede pásu s obrázkom */
 @media (max-width:720px){html[data-theme="beige"] .ibg-cta{background:url(bez/sila-myslienok-kurz-prace-s-mysliou-mobil-1400.webp) 100% 40%/cover no-repeat}
 html[data-theme="beige"] .ibg-cta .im{visibility:hidden}
 html[data-theme="beige"] .ibg-hu{background:url(bez/hudba-432-hz-spievajuca-misa-mobil-1400.webp) 79% 50%/cover no-repeat}
 html[data-theme="beige"] .ibg-hu .im{visibility:hidden}}
+@media (max-width:720px){html[data-theme="dark"][data-style="beige"] body .ibg-hu{background-image:url(bez/hudba-432-hz-spievajuca-misa-mobil-1400.webp)}
+html[data-theme="dark"][data-style="beige"] body .ibg-cta{background-image:url(bez/sila-myslienok-kurz-prace-s-mysliou-mobil-1400.webp)}}
 /* ==BDARK-AUTO-START== */
 html[data-theme="dark"][data-style="beige"] body{color:#4A3560;background:#F8F5FC}
 html[data-theme="dark"][data-style="beige"] a{color:#9C7E64}
@@ -2854,6 +2871,7 @@ html[data-theme="dark"][data-style="beige"] .hsd i{background:#C9A24A}
 html[data-theme="dark"][data-style="beige"] .hsd button:focus-visible{outline:2px solid #C9A24A;outline-offset:2px;border-radius:6px}
 html[data-theme="dark"][data-style="beige"] .hip{border-radius:40px!important}
 @media (max-width:720px){html[data-theme="dark"][data-style="beige"] .hip{border-radius:28px!important}}
+@media (max-width:720px){html[data-theme="dark"][data-style="beige"] #hudba{background:#3E3027}html[data-theme="dark"][data-style="beige"] .ibg-hu{background:url(hudba-432-hz-spievajuca-misa-mobil-1400.webp) 79% 50%/cover no-repeat}html[data-theme="dark"][data-style="beige"] .ibg-hu::after{background:linear-gradient(180deg,rgba(62,48,39,0) 55%,#3E3027 100%)}html[data-theme="dark"][data-style="beige"] #info{background:#3E3027!important}html[data-theme="dark"][data-style="beige"] .ibg-cta{background:url(sila-myslienok-kurz-prace-s-mysliou-mobil-1400.webp) 100% 40%/cover no-repeat}html[data-theme="dark"][data-style="beige"] .ibg-cta::after{background:linear-gradient(180deg,rgba(62,48,39,0) 55%,#3E3027 100%)}}
 html[data-theme="dark"][data-style="beige"] body{color:#D3C5B7;background:#1D1612}
 html[data-theme="dark"][data-style="beige"] a{color:#D9BFA0}
 html[data-theme="dark"][data-style="beige"] a:hover{color:#F3ECE4}
@@ -3289,6 +3307,7 @@ html[data-theme="dark"][data-style="beige"] .hh .hss h2 span{color:#EBCF83!impor
 html[data-theme="dark"][data-style="beige"] .hsd button{border:0;background:none}
 html[data-theme="dark"][data-style="beige"] .hsd span{border-radius:2px;background:rgba(156,126,100,.2)}
 html[data-theme="dark"][data-style="beige"] .hsd i{background:#C9A24A}
+@media (max-width:720px){html[data-theme="dark"][data-style="beige"] #hudba{background:#3E3027}html[data-theme="dark"][data-style="beige"] .ibg-hu{background:url(hudba-432-hz-spievajuca-misa-mobil-1400.webp) 79% 50%/cover no-repeat}html[data-theme="dark"][data-style="beige"] .ibg-hu::after{background:linear-gradient(180deg,rgba(62,48,39,0) 55%,#3E3027 100%)}html[data-theme="dark"][data-style="beige"] #info{background:#3E3027!important}html[data-theme="dark"][data-style="beige"] .ibg-cta{background:url(sila-myslienok-kurz-prace-s-mysliou-mobil-1400.webp) 100% 40%/cover no-repeat}html[data-theme="dark"][data-style="beige"] .ibg-cta::after{background:linear-gradient(180deg,rgba(62,48,39,0) 55%,#3E3027 100%)}}
 html[data-theme="dark"][data-style="beige"] button.fl.thm{color:inherit}
 html[data-theme="dark"][data-style="beige"] .stb{border-radius:999px;border:1px solid rgba(201,162,74,.45);background:transparent;color:inherit}
 html[data-theme="dark"][data-style="beige"] .stb:hover{border-color:#C9A24A}
