@@ -1246,6 +1246,10 @@ html[data-theme="dark"] body{background:var(--dk-bg);color:var(--dk-tx)}
 .qct{bottom:84px;display:flex;flex-direction:column;justify-content:center}}
 
 
+
+/* ť pred interpunkciou: na Windows sa mäkčeň inak stráca */
+.tmk{margin-right:.06em}
+
 /* ==DARK-AUTO-START== */
 html[data-theme="dark"] body{color:#CDBEDD;background:#1A1024}
 html[data-theme="dark"] a{color:#C9AEEC}
