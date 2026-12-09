@@ -1032,3 +1032,5 @@ html:has(.cd2 .zx:checked){overflow:hidden}
 .qkd .more .rt p.hd{border-top-color:#5A3380}
 .qk summary{margin-top:4px}
 .qkd .qm summary{color:#EBCF83}
+.pqc{display:flex;justify-content:center;margin-top:28px}
+.row>.pqc{flex:1 1 100%;margin-top:4px}.pqc .btn{flex:none;border-radius:999px}
