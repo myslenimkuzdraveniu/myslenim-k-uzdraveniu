@@ -83,3 +83,10 @@ function start(){
 }
 if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',start);else start();
 })();
+
+/* ---------- Zobraziť menej: vráti stránku späť na zatvorenú kartu ---------- */
+document.addEventListener('toggle',function(e){
+  var t=e.target;if(!t||!t.matches||!t.matches('details.more')||t.open)return;
+  var c=t.closest('.card,.tq')||t.parentElement,hd=document.querySelector('.hds'),h=hd?hd.getBoundingClientRect().bottom:0,r=c.getBoundingClientRect();
+  if(r.top<h+8){var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;window.scrollTo({top:window.scrollY+r.top-Math.max(h,0)-16,behavior:rm?'auto':'smooth'})}
+},true);
