@@ -999,3 +999,18 @@ html:has(.cd2 .zx:checked){overflow:hidden}
 @media (max-width:420px){.qcd button{width:18px}.qcd span{width:12px}.qcd{margin-left:auto}}
 .btn .bl{line-height:1.25}
 @media (max-width:360px){.qcbt{flex:0 0 40px;min-width:40px;width:40px;height:40px}.qck{left:18px;right:18px}}
+/* Mobil: Hudba nadpis, certifikáty */
+@media (max-width:720px){
+#hudba h2 span{display:block;white-space:nowrap}
+.cd2 .ss{padding:0 42px}
+.cd2 .sa{width:32px;height:32px;margin-top:-16px}
+.cd2 .sa svg{width:15px;height:15px}
+.cd2 .sap{left:2px}.cd2 .san{right:2px}
+.cd2 .zm{font-size:0;gap:0;width:30px;height:30px;padding:0;justify-content:center;right:8px;bottom:8px}
+.cd2 .zm svg{width:16px;height:16px}
+.cd2 .sn{flex-wrap:nowrap;gap:6px}
+.cd2 .sb{min-height:36px;padding:0 11px;font-size:12px}
+.cd2 .spz{flex:0 0 36px;width:36px;height:36px;margin-left:4px}
+.cd2 .spz svg{width:13px;height:13px}
+}
+@media (max-width:360px){.cd2 .sn{gap:4px}.cd2 .sb{padding:0 9px;font-size:11.5px}.cd2 .spz{flex-basis:34px;width:34px;height:34px;margin-left:2px}}
