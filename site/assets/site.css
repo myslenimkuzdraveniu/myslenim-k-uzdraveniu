@@ -964,3 +964,16 @@ html:has(.cd2 .zx:checked){overflow:hidden}
 .stx .rt p:not(.ld){font-size:17px;line-height:1.75;color:#55426A}
 @media (max-width:900px){.stw{max-width:none;aspect-ratio:4/3}}
 @media (max-width:520px){.stw{aspect-ratio:4/5}}
+/* Objednať prednášku + formulár */
+.pgl{border:1px solid rgba(201,162,74,.28);min-height:clamp(360px,32vw,440px)}
+.pgl .pghi::after{background:linear-gradient(90deg,rgba(42,15,61,.92) 0%,rgba(42,15,61,.6) 42%,rgba(42,15,61,.05) 72%)}
+.pgl .pghi img{object-position:80% 50%}
+.pgl .pghc{max-width:620px}
+.pgl .pghc p{font-family:Lato,system-ui,sans-serif;font-size:19px!important;line-height:1.6}
+.fpc{justify-content:flex-start}
+.fpw{position:relative;margin-top:auto;display:flex;justify-content:center;align-items:flex-end;padding-top:24px}
+.fpw::before{content:"";position:absolute;left:50%;bottom:0;width:min(100%,380px);aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle at 50% 40%,rgba(201,162,74,.35) 0%,rgba(107,63,160,.35) 45%,rgba(61,22,86,0) 70%);border:1px solid rgba(201,162,74,.35)}
+.fpr{position:relative;display:block;width:min(100%,340px);height:auto;margin-bottom:-128px;filter:drop-shadow(0 20px 40px rgba(20,5,30,.45))}
+@media (max-width:820px){.fpw{margin-top:8px}.fpr{width:min(70%,260px);margin-bottom:0}.fpw::before{width:min(80%,300px)}}
+@media (max-width:720px){.pgl{padding-top:clamp(190px,52vw,240px)!important}}
+@media (max-width:720px){.pgl .pghi img{object-position:74% 35%}.pgl .btn{font-size:15.5px!important;min-height:54px!important;padding:0 18px!important;white-space:nowrap}}
