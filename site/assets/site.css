@@ -1223,8 +1223,9 @@ html[data-theme="dark"] body{background:var(--dk-bg);color:var(--dk-tx)}
 .hmb.hmon .hmq{display:flex}
 @keyframes hmq{0%,100%{height:5px}50%{height:16px}}
 .hmp{position:fixed;left:-9999px;top:0;width:200px;height:200px;overflow:hidden;opacity:0;pointer-events:none}
-@media (max-width:720px){.hmb{height:44px;padding:0 14px 0 12px;font-size:13px}.hmb:not(.hmon) .hml{display:none}.hmb:not(.hmon){width:44px;padding:0;justify-content:center}}
+@media (max-width:720px){.hmb{width:40px;height:40px;padding:0;justify-content:center;left:12px;bottom:calc(12px + env(safe-area-inset-bottom));opacity:.82;box-shadow:0 6px 16px -10px rgba(42,15,61,.5)}.hmb .hml{display:none}.hmb svg{width:17px;height:17px}.hmq{height:13px}.hmq i{width:2.5px}@keyframes hmq{0%,100%{height:4px}50%{height:13px}}}
 @media (prefers-reduced-motion:reduce){.hmq i{animation:none;height:10px}}
+
 
 
 
@@ -2244,6 +2245,7 @@ html[data-theme="beige"] .hip{border-radius:40px!important}
 html[data-theme="beige"] .hmb{border-radius:999px;border:1px solid rgba(176,143,104,.55);background:#EFE5D9;color:#8E6F52;box-shadow:0 10px 28px -12px rgba(120,98,82,.6)}
 html[data-theme="beige"] .hmb:focus-visible{outline:2px solid #C8AE88;outline-offset:3px}
 html[data-theme="beige"] .hmq i{border-radius:2px;background:#EADBC2}
+@media (max-width:720px){html[data-theme="beige"] .hmb{box-shadow:0 6px 16px -10px rgba(120,98,82,.5)}}
 html[data-theme="beige"] button.fl.thm{color:inherit}
 html[data-theme="beige"] .stb{border-radius:999px;border:1px solid rgba(176,143,104,.45);background:transparent;color:inherit}
 html[data-theme="beige"] .stb:hover{border-color:#C8AE88}
@@ -2900,6 +2902,7 @@ html[data-theme="dark"][data-style="beige"] .hip{border-radius:40px!important}
 html[data-theme="dark"][data-style="beige"] .hmb{border-radius:999px;border:1px solid rgba(201,162,74,.55);background:#3E3027;color:#EBCF83;box-shadow:0 10px 28px -12px rgba(46,35,28,.6)}
 html[data-theme="dark"][data-style="beige"] .hmb:focus-visible{outline:2px solid #C9A24A;outline-offset:3px}
 html[data-theme="dark"][data-style="beige"] .hmq i{border-radius:2px;background:#EBCF83}
+@media (max-width:720px){html[data-theme="dark"][data-style="beige"] .hmb{box-shadow:0 6px 16px -10px rgba(46,35,28,.5)}}
 html[data-theme="dark"][data-style="beige"] body{color:#D3C5B7;background:#1D1612}
 html[data-theme="dark"][data-style="beige"] a{color:#D9BFA0}
 html[data-theme="dark"][data-style="beige"] a:hover{color:#F3ECE4}
