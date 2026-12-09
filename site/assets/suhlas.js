@@ -52,11 +52,14 @@ function make(){
   window.onYouTubeIframeAPIReady=function(){
     p=new YT.Player(box.appendChild(d.createElement('div')),{host:'https://www.youtube-nocookie.com',videoId:V,width:200,height:200,
       playerVars:{autoplay:0,controls:0,playsinline:1,start:Math.floor(st.t||0)},
-      events:{onReady:function(){ready=true;p.setVolume(35);if(want){p.seekTo(st.t||0,true);p.playVideo()}},
-              onStateChange:function(e){if(e.data===1){ui(true);disarm()}else if(e.data===0){p.seekTo(0,true);p.playVideo()}else if(e.data===2&&want){ui(false)}}}});
+      events:{onReady:function(){ready=true;p.setVolume(0);if(want){p.seekTo(st.t||0,true);p.playVideo()}},
+              onStateChange:function(e){if(e.data===1){ui(true);disarm();fade()}else if(e.data===0){p.seekTo(0,true);p.playVideo()}else if(e.data===2&&want){ui(false)}}}});
   };
   var s=d.createElement('script');s.src='https://www.youtube.com/iframe_api';d.head.appendChild(s);
 }
+/* hudba potichu: hlasitosť 15 %, nábeh postupne počas 5 sekúnd */
+var VOL=15,ft=null;
+function fade(){if(!p||!p.setVolume||ft)return;var v=0;p.setVolume(0);ft=setInterval(function(){v+=1;p.setVolume(Math.min(v,VOL));if(v>=VOL){clearInterval(ft)}},5000/VOL)}
 /* prehliadač niekedy zvuk bez ťuknutia nepustí – vtedy sa hudba rozbehne pri prvom ťuknutí kdekoľvek */
 function g(e){if(e.target.closest&&(e.target.closest('.hmb')||e.target.closest('.cks')))return;if(want&&ready&&p.getPlayerState()!==1)p.playVideo()}
 function arm(){if(armed)return;armed=true;['click','touchend','keydown'].forEach(function(t){d.addEventListener(t,g,true)})}
