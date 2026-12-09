@@ -1307,6 +1307,10 @@ html.cksv .hmb{display:none}
 .qct cite{display:flex;align-items:center;line-height:20px}
 .qct cite::before{flex:0 0 34px;height:1px}
 
+/* Video na Domove – orezanie čiernych pásov priamo v nahrávke (hore 8, dole 9 z 360 riadkov) */
+.ytl.ytcrop{aspect-ratio:640/343;overflow:hidden}
+.ytl.ytcrop iframe{inset:auto;left:0;top:-2.333%;width:100%;height:104.956%}
+
 /* ==DARK-AUTO-START== */
 html[data-theme="dark"] body{color:#CDBEDD;background:#1A1024}
 html[data-theme="dark"] a{color:#C9AEEC}
