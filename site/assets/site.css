@@ -981,3 +981,21 @@ html:has(.cd2 .zx:checked){overflow:hidden}
 .pgl{min-height:0!important;background:radial-gradient(120% 140% at 100% 0%,#5A2380 0%,#3D1656 45%,#2A0F3D 100%)!important;padding:clamp(40px,5vw,72px) clamp(28px,6vw,88px)!important;justify-content:space-between;flex-wrap:wrap;gap:28px}
 .pgl .pghc{max-width:640px}
 @media (max-width:720px){.pgl{padding:36px 22px!important}}
+/* Mobilné opravy */
+.nw{white-space:nowrap}
+.pgl .pghc{min-width:0;width:100%}
+.pgl .btn{white-space:normal!important;text-align:left;line-height:1.25;height:auto!important;padding-top:12px!important;padding-bottom:12px!important}
+.qcbt{flex:0 0 44px;min-width:44px}
+@media (max-width:900px){
+.vbg{margin:0 calc(50% - 50vw);padding:4px 13vw 14px;scroll-padding:0 13vw}
+.vbc{flex:0 0 74vw!important;scroll-snap-align:center}
+}
+@media (max-width:420px){
+.qcd button{width:24px}.qcd span{width:16px}
+.qck{gap:6px}
+.qct blockquote{font-size:clamp(22px,7vw,28px)}
+}
+.bl{display:inline;min-width:0}
+@media (max-width:420px){.qcd button{width:18px}.qcd span{width:12px}.qcd{margin-left:auto}}
+.btn .bl{line-height:1.25}
+@media (max-width:360px){.qcbt{flex:0 0 40px;min-width:40px;width:40px;height:40px}.qck{left:18px;right:18px}}
