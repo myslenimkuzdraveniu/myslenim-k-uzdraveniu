@@ -1320,6 +1320,11 @@ html.cksv .hmb{display:none}
 
 
 
+
+/* Domov – video + Galileo medzi sekciami */
+.vgs>.vidw,.vgs>.galq{flex:none!important;width:100%;margin-left:auto!important;margin-right:auto!important}
+.vgs{padding-bottom:0!important}
+
 /* ==DARK-AUTO-START== */
 html[data-theme="dark"] body{color:#CDBEDD;background:#1A1024}
 html[data-theme="dark"] a{color:#C9AEEC}
