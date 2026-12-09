@@ -1,15 +1,15 @@
 /* Súhlas s cookies (YouTube) + hudba 432 Hz + vložené videá.
    YouTube sa nenačíta, kým návštevník nesúhlasí (alebo sám neklikne na konkrétne video). */
 (function(){
-var K='mku-suhlas',KH='mku-hudba',V='VNiYeoLsQnA',ROK=365*864e5,
+var K='mku-suhlas',KH='mku-hudba',V='VNiYeoLsQnA',ROK=365*864e5,BV=1,  /* BV = verzia lišty; pri zmene lišty zvýšiť, všetkých sa opýta znova */
     d=document,root=d.documentElement,c=null,st={};
 try{c=JSON.parse(localStorage.getItem(K)||'null')}catch(e){}
-if(c&&(!c.d||Date.now()-c.d>ROK))c=null;           /* rozhodnutie platí 12 mesiacov */
+if(c&&(c.v!==BV||!c.d||Date.now()-c.d>ROK))c=null;           /* rozhodnutie platí 12 mesiacov */
 try{st=JSON.parse(localStorage.getItem(KH)||'{}')}catch(e){}
 var ok=!!(c&&c.yt);
 
 function rid(){return Math.random().toString(36).slice(2,10)+Date.now().toString(36)}
-function setC(yt){c={v:1,yt:yt,d:Date.now(),id:(c&&c.id)||rid()};try{localStorage.setItem(K,JSON.stringify(c))}catch(e){}ok=yt}
+function setC(yt){c={v:BV,yt:yt,d:Date.now(),id:(c&&c.id)||rid()};try{localStorage.setItem(K,JSON.stringify(c))}catch(e){}ok=yt}
 
 /* ---------- lišta ---------- */
 var bar=null;
