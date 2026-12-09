@@ -1287,6 +1287,8 @@ html.cksv .hmb{display:none}
 .cd2 .san{right:calc(50% - 56px)}
 }
 
+
+
 /* ==DARK-AUTO-START== */
 html[data-theme="dark"] body{color:#CDBEDD;background:#1A1024}
 html[data-theme="dark"] a{color:#C9AEEC}
