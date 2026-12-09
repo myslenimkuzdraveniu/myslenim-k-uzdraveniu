@@ -1015,3 +1015,20 @@ html:has(.cd2 .zx:checked){overflow:hidden}
 }
 @media (max-width:360px){.cd2 .sn{gap:4px}.cd2 .sb{padding:0 9px;font-size:11.5px}.cd2 .spz{flex-basis:34px;width:34px;height:34px;margin-left:2px}}
 .dmb{display:block;white-space:nowrap;margin-top:6px}
+/* Karty s otázkami */
+.card.qk{padding:0!important;overflow:hidden;display:flex;flex-direction:column;border-radius:28px}
+.card.qkd{background:#3D1656;color:#F1E9F8}
+.qki{height:auto!important;aspect-ratio:16/10;display:block}
+.qkb{padding:28px 28px 22px;display:flex;flex-direction:column;gap:6px}
+.qk .rt{font-size:16px;line-height:1.6}
+.qk .rt p{margin:0 0 10px;padding-left:18px;position:relative}
+.qk .rt p::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:#C9A24A}
+.qk .rt p.hd{padding-left:0;font-family:'Playfair Display',Georgia,serif;font-weight:500!important;font-size:21px;line-height:1.3;color:#3D1656;margin:6px 0 12px}
+.qk .rt p.hd::before{display:none}
+.qkd .rt p.hd{color:#fff}
+.qkd .rt p{color:#E6DAF2}
+.qk .more[open]{margin-top:0}
+.qk .more .rt p.hd{margin-top:18px;padding-top:16px;border-top:1px solid #EADFF5}
+.qkd .more .rt p.hd{border-top-color:#5A3380}
+.qk summary{margin-top:4px}
+.qkd .qm summary{color:#EBCF83}
