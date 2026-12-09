@@ -1148,6 +1148,14 @@ html[data-theme="dark"] body{background:var(--dk-bg);color:var(--dk-tx)}
 
 
 
+/* Citáty na mobile: celý obrázok hore, text pod ním */
+@media (max-width:720px){.qcb{height:calc(56.25vw + 275px)}
+.qcs .qci{height:56.25vw}
+.qcs::after{background:linear-gradient(180deg,rgba(61,22,86,0) 0%,rgba(61,22,86,0) calc(56.25vw - 70px),#3D1656 calc(56.25vw - 2px),#3D1656 100%)}
+.qct{bottom:auto;top:calc(56.25vw + 6px)}
+.qcb.qvis .qcs.qon .qci{animation:none}}
+
+
 /* ==DARK-AUTO-START== */
 html[data-theme="dark"] body{color:#CDBEDD;background:#1A1024}
 html[data-theme="dark"] a{color:#C9AEEC}
@@ -1577,6 +1585,7 @@ html[data-theme="dark"] .otm{border-radius:27px 27px 0 0;background:#3D1656}
 html[data-theme="dark"] .ob.obx .obo{background:linear-gradient(90deg,#3D1656 0%,#3D1656 38%,rgba(61,22,86,.6) 56%,rgba(61,22,86,.1) 80%,rgba(61,22,86,0) 100%)}
 @media (max-width:720px){html[data-theme="dark"] .ob.obx .obo{background:linear-gradient(180deg,rgba(61,22,86,0) 0%,rgba(61,22,86,.15) 30vw,#3D1656 66vw,#3D1656 100%)}}
 html[data-theme="dark"] button.thm{background:none;border:0}
+@media (max-width:720px){html[data-theme="dark"] .qcs::after{background:linear-gradient(180deg,rgba(61,22,86,0) 0%,rgba(61,22,86,0) calc(56.25vw - 70px),#3D1656 calc(56.25vw - 2px),#3D1656 100%)}}
 html[data-theme="dark"] button.fl.thm{color:inherit}
 html[data-theme="dark"] .stb{border-radius:999px;border:1px solid rgba(201,162,74,.45);background:transparent;color:inherit}
 html[data-theme="dark"] .stb:hover{border-color:#C9A24A}
@@ -2139,6 +2148,7 @@ html[data-theme="beige"] .otm{border-radius:27px 27px 0 0;background:#EFE5D9}
 html[data-theme="beige"] .ob.obx .obo{background:linear-gradient(90deg,#EFE5D9 0%,#EFE5D9 38%,rgba(239,229,217,.6) 56%,rgba(239,229,217,.1) 80%,rgba(239,229,217,0) 100%)}
 @media (max-width:720px){html[data-theme="beige"] .ob.obx .obo{background:linear-gradient(180deg,rgba(239,229,217,0) 0%,rgba(239,229,217,.15) 30vw,#EFE5D9 66vw,#EFE5D9 100%)}}
 html[data-theme="beige"] button.thm{background:none;border:0}
+@media (max-width:720px){html[data-theme="beige"] .qcs::after{background:linear-gradient(180deg,rgba(239,229,217,0) 0%,rgba(239,229,217,0) calc(56.25vw - 70px),#EFE5D9 calc(56.25vw - 2px),#EFE5D9 100%)}}
 html[data-theme="beige"] button.fl.thm{color:inherit}
 html[data-theme="beige"] .stb{border-radius:999px;border:1px solid rgba(176,143,104,.45);background:transparent;color:inherit}
 html[data-theme="beige"] .stb:hover{border-color:#C8AE88}
@@ -2771,6 +2781,7 @@ html[data-theme="dark"][data-style="beige"] .ob.obx .obo{background:linear-gradi
 @media (max-width:720px){html[data-theme="dark"][data-style="beige"] .ob.obx .obo{background:linear-gradient(180deg,rgba(62,48,39,0) 0%,rgba(62,48,39,.15) 30vw,#3E3027 66vw,#3E3027 100%)}}
 html[data-theme="dark"][data-style="beige"] button.thm{background:none;border:0}
 html[data-theme="dark"][data-style="beige"] body{background:var(--dk-bg);color:var(--dk-tx)}
+@media (max-width:720px){html[data-theme="dark"][data-style="beige"] .qcs::after{background:linear-gradient(180deg,rgba(62,48,39,0) 0%,rgba(62,48,39,0) calc(56.25vw - 70px),#3E3027 calc(56.25vw - 2px),#3E3027 100%)}}
 html[data-theme="dark"][data-style="beige"] body{color:#D3C5B7;background:#1D1612}
 html[data-theme="dark"][data-style="beige"] a{color:#D9BFA0}
 html[data-theme="dark"][data-style="beige"] a:hover{color:#F3ECE4}
@@ -3199,6 +3210,7 @@ html[data-theme="dark"][data-style="beige"] .otm{border-radius:27px 27px 0 0;bac
 html[data-theme="dark"][data-style="beige"] .ob.obx .obo{background:linear-gradient(90deg,#3E3027 0%,#3E3027 38%,rgba(62,48,39,.6) 56%,rgba(62,48,39,.1) 80%,rgba(62,48,39,0) 100%)}
 @media (max-width:720px){html[data-theme="dark"][data-style="beige"] .ob.obx .obo{background:linear-gradient(180deg,rgba(62,48,39,0) 0%,rgba(62,48,39,.15) 30vw,#3E3027 66vw,#3E3027 100%)}}
 html[data-theme="dark"][data-style="beige"] button.thm{background:none;border:0}
+@media (max-width:720px){html[data-theme="dark"][data-style="beige"] .qcs::after{background:linear-gradient(180deg,rgba(62,48,39,0) 0%,rgba(62,48,39,0) calc(56.25vw - 70px),#3E3027 calc(56.25vw - 2px),#3E3027 100%)}}
 html[data-theme="dark"][data-style="beige"] button.fl.thm{color:inherit}
 html[data-theme="dark"][data-style="beige"] .stb{border-radius:999px;border:1px solid rgba(201,162,74,.45);background:transparent;color:inherit}
 html[data-theme="dark"][data-style="beige"] .stb:hover{border-color:#C9A24A}
