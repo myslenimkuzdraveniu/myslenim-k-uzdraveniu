@@ -49,7 +49,7 @@ def sub(val, m, shadow=False):
         return x.group(0)
     v = RGB.sub(r, v)
     if not shadow:
-        v = RGBA4.sub(lambda x: f'rgba({x.group(1)},{x.group(2)},{x.group(3)},{round(float(x.group(4))*0.66,3)})' if (int(x.group(1)),int(x.group(2)),int(x.group(3))) in OVER else x.group(0), v)
+        pass  # v3: bez škálovania priehľadnosti prekrytí
     return v
 
 def role(prop):
