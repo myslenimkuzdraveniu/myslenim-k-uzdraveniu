@@ -34,6 +34,8 @@ RGBA = [((61, 22, 86), (239, 229, 217)), ((42, 15, 61), (247, 241, 234)), ((32, 
 SHADOW = [((61, 22, 86), (120, 98, 82)), ((42, 15, 61), (120, 98, 82)), ((32, 10, 48), (120, 98, 82)), ((0, 0, 0), (120, 98, 82))]
 HEX = re.compile(r'#([0-9A-Fa-f]{6}|[0-9A-Fa-f]{3})\b')
 RGB = re.compile(r'rgba?\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)\s*([,)])')
+OVER = {(247, 241, 234), (239, 229, 217)}
+RGBA4 = re.compile(r'rgba\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)\s*,\s*([\d.]+)\s*\)')
 GOLDBG = re.compile(r'background[^:]*:[^;]*#(C9A24A|EBCF83|D4B25E|F0D896|F3DFA6|D9C48A|F3DC9C)', re.I)
 
 def sub(val, m, shadow=False):
@@ -42,9 +44,13 @@ def sub(val, m, shadow=False):
     def r(x):
         t = tuple(int(x.group(i)) for i in (1, 2, 3))
         for a, b in tbl:
-            if a == t: return f'rgba({b[0]},{b[1]},{b[2]}{x.group(4)}' if x.group(4) == ',' else f'rgb({b[0]},{b[1]},{b[2]})'
+            if a == t:
+                return f'rgba({b[0]},{b[1]},{b[2]}{x.group(4)}' if x.group(4) == ',' else f'rgb({b[0]},{b[1]},{b[2]})'
         return x.group(0)
-    return RGB.sub(r, v)
+    v = RGB.sub(r, v)
+    if not shadow:
+        v = RGBA4.sub(lambda x: f'rgba({x.group(1)},{x.group(2)},{x.group(3)},{round(float(x.group(4))*0.66,3)})' if (int(x.group(1)),int(x.group(2)),int(x.group(3))) in OVER else x.group(0), v)
+    return v
 
 def role(prop):
     if prop in ('color', 'fill', 'stroke', '-webkit-text-fill-color', 'caret-color', 'text-decoration-color', 'accent-color'): return TXT
