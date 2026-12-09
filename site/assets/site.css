@@ -1034,3 +1034,13 @@ html:has(.cd2 .zx:checked){overflow:hidden}
 .qkd .qm summary{color:#EBCF83}
 .pqc{display:flex;justify-content:center;margin-top:28px}
 .row>.pqc{flex:1 1 100%;margin-top:4px}.pqc .btn{flex:none;border-radius:999px}
+.pqc{margin:28px 0 clamp(40px,6vw,72px)}
+@media (max-width:720px){
+.hip{border-radius:32px 32px 0 0!important}
+.hip>.sec{gap:32px!important;padding-top:48px!important;padding-bottom:56px!important}
+.hip svg{width:30px;height:22px}
+.hip .q{font-size:24px!important;line-height:1.35}
+.hip .eb{font-size:11.5px}
+.hip iframe{border-radius:0}
+.hip>.sec>div:last-child{margin:0 -4px}
+}
