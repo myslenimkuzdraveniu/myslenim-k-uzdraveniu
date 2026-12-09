@@ -1198,6 +1198,7 @@ html[data-theme="dark"] body{background:var(--dk-bg);color:var(--dk-tx)}
 .hip>.w{padding-left:clamp(22px,5vw,64px);padding-right:clamp(22px,5vw,64px)}
 @media (max-width:720px){.hip{border-radius:28px!important}}
 
+
 /* ==DARK-AUTO-START== */
 html[data-theme="dark"] body{color:#CDBEDD;background:#1A1024}
 html[data-theme="dark"] a{color:#C9AEEC}
@@ -2320,6 +2321,11 @@ html[data-theme="beige"] .ibg-gb::after{background:linear-gradient(180deg,rgba(2
 .rq.rqplay.rqvis:not(.rqhov) .rqd button[aria-current=true] i{width:0;animation:qpr var(--d) linear forwards}
 .rqd button:focus-visible{outline:2px solid #C9A24A;outline-offset:2px;border-radius:6px}
 @media (prefers-reduced-motion:reduce){.rqs{transition:none}}
+/* Béžová na mobile: postava a miska v strede pásu s obrázkom */
+@media (max-width:720px){html[data-theme="beige"] .ibg-cta{background:url(bez/sila-myslienok-kurz-prace-s-mysliou-mobil-1400.webp) 100% 40%/cover no-repeat}
+html[data-theme="beige"] .ibg-cta .im{visibility:hidden}
+html[data-theme="beige"] .ibg-hu{background:url(bez/hudba-432-hz-spievajuca-misa-mobil-1400.webp) 79% 50%/cover no-repeat}
+html[data-theme="beige"] .ibg-hu .im{visibility:hidden}}
 /* ==BDARK-AUTO-START== */
 html[data-theme="dark"][data-style="beige"] body{color:#4A3560;background:#F8F5FC}
 html[data-theme="dark"][data-style="beige"] a{color:#9C7E64}
