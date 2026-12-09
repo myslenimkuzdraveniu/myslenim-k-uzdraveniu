@@ -1213,7 +1213,7 @@ html[data-theme="dark"] body{background:var(--dk-bg);color:var(--dk-tx)}
 
 
 /* Hudba 432 Hz – plávajúce tlačidlo */
-.hmb{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;display:flex;align-items:center;gap:10px;height:48px;padding:0 16px 0 14px;border-radius:999px;border:1px solid rgba(201,162,74,.55);background:#3D1656;color:#EBCF83;font:600 14px/1 Lato,system-ui,sans-serif;letter-spacing:.02em;cursor:pointer;box-shadow:0 10px 28px -12px rgba(42,15,61,.6);transition:background .3s ease,transform .2s ease}
+.hmb{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;display:flex;align-items:center;gap:10px;height:48px;padding:0 16px 0 14px;border-radius:999px;border:1px solid rgba(201,162,74,.55);background:#3D1656;color:#EBCF83;font:600 14px/1 Lato,system-ui,sans-serif;letter-spacing:.02em;cursor:pointer;box-shadow:0 10px 28px -12px rgba(42,15,61,.6);transition:background .3s ease,transform .2s ease}
 .hmb:hover{transform:translateY(-2px)}
 .hmb{transition:background .3s ease,transform .45s cubic-bezier(.4,0,.2,1),opacity .45s ease}
 .hmb.hmh{transform:translateY(140%);opacity:0;pointer-events:none}
@@ -1225,7 +1225,7 @@ html[data-theme="dark"] body{background:var(--dk-bg);color:var(--dk-tx)}
 .hmb.hmon .hmq{display:flex}
 @keyframes hmq{0%,100%{height:5px}50%{height:16px}}
 .hmp{position:fixed;left:-9999px;top:0;width:200px;height:200px;overflow:hidden;opacity:0;pointer-events:none}
-@media (max-width:720px){.hmb{width:40px;height:40px;padding:0;justify-content:center;left:12px;bottom:calc(12px + env(safe-area-inset-bottom));opacity:.82;box-shadow:0 6px 16px -10px rgba(42,15,61,.5)}.hmb .hml{display:none}.hmb svg{width:17px;height:17px}.hmq{height:13px}.hmq i{width:2.5px}@keyframes hmq{0%,100%{height:4px}50%{height:13px}}}
+@media (max-width:720px){.hmb{width:40px;height:40px;padding:0;justify-content:center;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));opacity:.82;box-shadow:0 6px 16px -10px rgba(42,15,61,.5)}.hmb .hml{display:none}.hmb svg{width:17px;height:17px}.hmq{height:13px}.hmq i{width:2.5px}@keyframes hmq{0%,100%{height:4px}50%{height:13px}}}
 @media (prefers-reduced-motion:reduce){.hmq i{animation:none;height:10px}}
 
 
@@ -1237,6 +1237,14 @@ html[data-theme="dark"] body{background:var(--dk-bg);color:var(--dk-tx)}
 @media (max-width:720px){.hh{padding-top:calc(clamp(200px,55vw,280px) + 36px)!important}
 .ibg-hh{bottom:auto;height:calc(clamp(200px,55vw,280px) + 30px)}
 .ibg-hh::after{background:linear-gradient(180deg,rgba(42,15,61,0) 62%,#2A0F3D 100%)}}
+
+/* Úvod: ovládanie ako pri citátoch, menej prázdneho miesta */
+.hss{align-self:center}
+.hsk{display:flex;align-items:center;gap:10px;width:100%;margin-top:-6px}
+.hsk .hsd{margin:0 0 0 auto}
+@media (max-width:720px){.hh>div:not(.ibg){padding-bottom:0!important}.hsk{gap:8px}.hsk .qcbt{width:40px;height:40px;flex:0 0 40px;min-width:40px}.hsk .hsd button{width:26px}.hsk .hsd span{width:18px}
+.qct{bottom:84px;display:flex;flex-direction:column;justify-content:center}}
+
 
 /* ==DARK-AUTO-START== */
 html[data-theme="dark"] body{color:#CDBEDD;background:#1A1024}
