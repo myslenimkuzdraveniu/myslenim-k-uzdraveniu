@@ -1329,6 +1329,10 @@ html.cksv .hmb{display:none}
 .pgl .btn{letter-spacing:.035em;word-spacing:.18em;gap:14px}
 .pgl .btn .nw{letter-spacing:.06em;word-spacing:.22em}
 
+
+@media (max-width:370px){.pgl .pghc p br{display:none}}
+
+
 /* ==DARK-AUTO-START== */
 html[data-theme="dark"] body{color:#CDBEDD;background:#1A1024}
 html[data-theme="dark"] a{color:#C9AEEC}
