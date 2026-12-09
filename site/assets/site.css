@@ -1215,6 +1215,8 @@ html[data-theme="dark"] body{background:var(--dk-bg);color:var(--dk-tx)}
 /* Hudba 432 Hz – plávajúce tlačidlo */
 .hmb{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;display:flex;align-items:center;gap:10px;height:48px;padding:0 16px 0 14px;border-radius:999px;border:1px solid rgba(201,162,74,.55);background:#3D1656;color:#EBCF83;font:600 14px/1 Lato,system-ui,sans-serif;letter-spacing:.02em;cursor:pointer;box-shadow:0 10px 28px -12px rgba(42,15,61,.6);transition:background .3s ease,transform .2s ease}
 .hmb:hover{transform:translateY(-2px)}
+.hmb{transition:background .3s ease,transform .45s cubic-bezier(.4,0,.2,1),opacity .45s ease}
+.hmb.hmh{transform:translateY(140%);opacity:0;pointer-events:none}
 .hmb:focus-visible{outline:2px solid #C9A24A;outline-offset:3px}
 .hmq{display:none;align-items:flex-end;gap:2px;height:16px}
 .hmq i{display:block;width:3px;height:6px;border-radius:2px;background:#EBCF83;animation:hmq 1.1s ease-in-out infinite}
@@ -1225,6 +1227,7 @@ html[data-theme="dark"] body{background:var(--dk-bg);color:var(--dk-tx)}
 .hmp{position:fixed;left:-9999px;top:0;width:200px;height:200px;overflow:hidden;opacity:0;pointer-events:none}
 @media (max-width:720px){.hmb{width:40px;height:40px;padding:0;justify-content:center;left:12px;bottom:calc(12px + env(safe-area-inset-bottom));opacity:.82;box-shadow:0 6px 16px -10px rgba(42,15,61,.5)}.hmb .hml{display:none}.hmb svg{width:17px;height:17px}.hmq{height:13px}.hmq i{width:2.5px}@keyframes hmq{0%,100%{height:4px}50%{height:13px}}}
 @media (prefers-reduced-motion:reduce){.hmq i{animation:none;height:10px}}
+
 
 
 
