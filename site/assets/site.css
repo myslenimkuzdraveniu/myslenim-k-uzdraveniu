@@ -1612,3 +1612,5 @@ html[data-theme="dark"] [style*="border-radius:240px 240px 0 0"]{border-color:rg
 html[data-theme="dark"] img.pq[src*="nada-cicakova"]{filter:brightness(.74) contrast(.94) saturate(.9)}
 html[data-theme="dark"] .hds{background:rgba(45,17,66,.96)!important}
 html[data-theme="dark"] #hore{background:#2A0F3D!important}
+.fth{display:inline-flex;flex-wrap:wrap;align-items:center;gap:12px 28px}
+button.fl.thm{color:inherit}
