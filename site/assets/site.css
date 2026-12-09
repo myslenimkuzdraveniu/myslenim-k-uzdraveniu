@@ -1132,3 +1132,8 @@ p[style*="font-size:17px"],p[style*="font-size:18px"]{font-size:16px!important}
 /* Tlačidlo Chcem začať / Chcem zmenu – na mobile v jednom riadku */
 @media (max-width:720px){.btn.bcz{font-size:clamp(14px,4.4vw,17px)!important;padding-left:clamp(18px,5.5vw,28px)!important;padding-right:clamp(18px,5.5vw,28px)!important;gap:10px!important;max-width:100%}.btn.bcz .bl{white-space:nowrap}}
 @media (max-width:360px){.btn.bcz{font-size:13px!important;padding-left:14px!important;padding-right:14px!important;justify-content:center}.btn.bcz svg{display:none}}
+/* Formulár bez fotky – nadpis nad formulárom */
+.w.fpx{flex-direction:column;align-items:stretch!important;gap:28px!important;max-width:900px;margin-left:auto;margin-right:auto}
+.w.fpx>.fpc{flex:none!important;gap:14px!important}
+.w.fpx>form{flex:none!important;width:100%;box-sizing:border-box}
+@media (max-width:720px){.w.fpx{padding-top:48px!important;padding-bottom:80px!important}}
