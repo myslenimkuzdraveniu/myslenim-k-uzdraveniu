@@ -1112,3 +1112,20 @@ p[style*="font-size:17px"],p[style*="font-size:18px"]{font-size:16px!important}
 .card{padding:24px 22px!important}
 .card.qk,.card.ir,.card.pk,.card.mc{padding:0!important}
 }
+/* ===== Okruhy – obrázky (2026-12) ===== */
+.otm{display:block;margin:-32px -32px 0;aspect-ratio:16/9;overflow:hidden;border-radius:27px 27px 0 0;background:#3D1656}
+.otm .oti{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+.ot:hover .oti{transform:scale(1.05)}
+.ot{gap:22px}
+.ob.obx{isolation:isolate}
+.ob.obx .obi{position:absolute;top:0;bottom:0;right:0;left:auto;width:62%;height:100%;object-fit:cover;object-position:right center;z-index:-2}
+.ob.obx .obo{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#3D1656 0%,#3D1656 38%,rgba(61,22,86,.6) 56%,rgba(61,22,86,.1) 80%,rgba(61,22,86,0) 100%)}
+.ob.obx .on{display:none}
+@media (max-width:720px){
+ .otm{margin:-24px -22px 0}
+ .ot{padding:24px 22px}
+ .ob.obx{padding-top:62vw}
+ .od>p[style*="clamp(21px"]{font-size:19px!important;line-height:1.5!important}
+ .ob.obx .obi{width:100%;left:0;height:68vw;bottom:auto;object-position:70% center}
+ .ob.obx .obo{background:linear-gradient(180deg,rgba(61,22,86,0) 0%,rgba(61,22,86,.15) 30vw,#3D1656 66vw,#3D1656 100%)}
+}
