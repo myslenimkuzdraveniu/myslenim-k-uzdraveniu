@@ -1193,6 +1193,11 @@ html[data-theme="dark"] body{background:var(--dk-bg);color:var(--dk-tx)}
 @media (prefers-reduced-motion:reduce){.hss,.ibg-hh .im.hof{transition:none}}
 
 
+/* Hippokrates + video: rovnako široká karta ako ostatné, s medzerou nad ňou */
+.hip{width:calc(100% - 2*clamp(20px,4vw,40px));max-width:1160px;margin:clamp(24px,4vw,48px) auto 0;border-radius:40px!important;overflow:hidden}
+.hip>.w{padding-left:clamp(22px,5vw,64px);padding-right:clamp(22px,5vw,64px)}
+@media (max-width:720px){.hip{border-radius:28px!important}}
+
 /* ==DARK-AUTO-START== */
 html[data-theme="dark"] body{color:#CDBEDD;background:#1A1024}
 html[data-theme="dark"] a{color:#C9AEEC}
@@ -2199,6 +2204,8 @@ html[data-theme="beige"] .hsd button{border:0;background:none}
 html[data-theme="beige"] .hsd span{border-radius:2px;background:rgba(142,111,82,.2)}
 html[data-theme="beige"] .hsd i{background:#DCC6A3}
 html[data-theme="beige"] .hsd button:focus-visible{outline:2px solid #C8AE88;outline-offset:2px;border-radius:6px}
+html[data-theme="beige"] .hip{border-radius:40px!important}
+@media (max-width:720px){html[data-theme="beige"] .hip{border-radius:28px!important}}
 html[data-theme="beige"] button.fl.thm{color:inherit}
 html[data-theme="beige"] .stb{border-radius:999px;border:1px solid rgba(176,143,104,.45);background:transparent;color:inherit}
 html[data-theme="beige"] .stb:hover{border-color:#C8AE88}
@@ -2839,6 +2846,8 @@ html[data-theme="dark"][data-style="beige"] .hsd button{border:0;background:none
 html[data-theme="dark"][data-style="beige"] .hsd span{border-radius:2px;background:rgba(156,126,100,.2)}
 html[data-theme="dark"][data-style="beige"] .hsd i{background:#C9A24A}
 html[data-theme="dark"][data-style="beige"] .hsd button:focus-visible{outline:2px solid #C9A24A;outline-offset:2px;border-radius:6px}
+html[data-theme="dark"][data-style="beige"] .hip{border-radius:40px!important}
+@media (max-width:720px){html[data-theme="dark"][data-style="beige"] .hip{border-radius:28px!important}}
 html[data-theme="dark"][data-style="beige"] body{color:#D3C5B7;background:#1D1612}
 html[data-theme="dark"][data-style="beige"] a{color:#D9BFA0}
 html[data-theme="dark"][data-style="beige"] a:hover{color:#F3ECE4}
