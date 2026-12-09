@@ -57,8 +57,8 @@ function make(){
   };
   var s=d.createElement('script');s.src='https://www.youtube.com/iframe_api';d.head.appendChild(s);
 }
-/* hudba potichu: hlasitosť 15 %, nábeh postupne počas 5 sekúnd */
-var VOL=15,ft=null;
+/* hudba potichu: hlasitosť 10 %, nábeh postupne počas 5 sekúnd */
+var VOL=10,ft=null;
 function fade(){if(!p||!p.setVolume||ft)return;var v=0;p.setVolume(0);ft=setInterval(function(){v+=1;p.setVolume(Math.min(v,VOL));if(v>=VOL){clearInterval(ft)}},5000/VOL)}
 /* prehliadač niekedy zvuk bez ťuknutia nepustí – vtedy sa hudba rozbehne pri prvom ťuknutí kdekoľvek */
 function g(e){if(e.target.closest&&(e.target.closest('.hmb')||e.target.closest('.cks')))return;if(want&&ready&&p.getPlayerState()!==1)p.playVideo()}
