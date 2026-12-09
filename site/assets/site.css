@@ -1014,3 +1014,4 @@ html:has(.cd2 .zx:checked){overflow:hidden}
 .cd2 .spz svg{width:13px;height:13px}
 }
 @media (max-width:360px){.cd2 .sn{gap:4px}.cd2 .sb{padding:0 9px;font-size:11.5px}.cd2 .spz{flex-basis:34px;width:34px;height:34px;margin-left:2px}}
+.dmb{display:block;white-space:nowrap;margin-top:6px}
