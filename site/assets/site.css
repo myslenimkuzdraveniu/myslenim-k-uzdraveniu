@@ -1063,3 +1063,13 @@ html:has(.cd2 .zx:checked){overflow:hidden}
 .dsc h3{font-size:21px!important;line-height:1.25!important}
 .dsc .rt{font-size:15.5px;line-height:1.65}
 }
+/* Byť víťaz, či obeť */
+.vsb{position:relative;overflow:hidden;flex:1 1 340px;min-width:0;border-radius:32px;min-height:clamp(200px,20vw,260px);display:flex;align-items:center;justify-content:center;text-align:center;padding:clamp(24px,3vw,44px);box-sizing:border-box;background:#3D1656}
+.vsb .vsi{position:absolute;inset:0}
+.vsb::after{content:"";position:absolute;inset:0}
+.vso::after{background:rgba(40,30,55,.55)}
+.vsv::after{background:linear-gradient(0deg,rgba(42,15,61,.7),rgba(42,15,61,.35))}
+.vsb p{position:relative;z-index:1;margin:0;font-weight:700;letter-spacing:.14em;line-height:1.7;font-size:clamp(15px,1.6vw,21px);text-shadow:0 2px 16px rgba(20,8,30,.6)}
+.vso p{color:#E6DAF2}
+.vsv p{color:#F0D896}
+@media (max-width:720px){.vsb{min-height:150px;border-radius:24px;padding:22px}.vsb p{font-size:15px;letter-spacing:.12em}.vsc{width:48px!important;height:48px!important;font-size:19px!important;margin:-6px 0}}
