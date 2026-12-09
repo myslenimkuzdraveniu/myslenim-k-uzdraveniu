@@ -1601,4 +1601,12 @@ html[data-theme="dark"] #hore .thm .ic{border-color:#C9A24A!important;color:#EBC
 html[data-theme="dark"] #hore .tb:hover .ic,html[data-theme="dark"] #hore .tb:focus-visible .ic{border-color:#C9A24A!important;color:#EBCF83;background:rgba(201,162,74,.12)!important}
 html[data-theme="dark"] .hds{background:rgba(19,10,28,.94)!important}
 html{transition:none}
-html[data-theme="dark"] [style*="border-radius:240px 240px 0 0"]{display:none!important}
+/* Menu na mobile – tlačidlá s rezervou */
+.mpc,.mps{padding:0 16px;box-sizing:border-box;white-space:nowrap;font-size:15px}
+.mpc{flex:1.3 1 0;gap:8px}.mps{flex:1 1 0}
+.mpc svg{flex:none}
+@media (max-width:360px){.mpc,.mps{font-size:14px;padding:0 12px}.mpf{gap:8px}}
+/* Nočný režim – portréty jemnejšie, nech nesvietia */
+html[data-theme="dark"] img[src*="nada-cicakova"]{filter:brightness(.8) contrast(.92) saturate(.88)}
+html[data-theme="dark"] [style*="border-radius:240px 240px 0 0"]{border-color:rgba(201,174,236,.22)!important}
+html[data-theme="dark"] img.pq[src*="nada-cicakova"]{filter:brightness(.74) contrast(.94) saturate(.9)}
