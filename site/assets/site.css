@@ -1233,6 +1233,11 @@ html[data-theme="dark"] body{background:var(--dk-bg);color:var(--dk-tx)}
 
 
 
+/* Úvod na mobile: obrázok ako pás hore (ako v béžovej svetlej), text pod ním */
+@media (max-width:720px){.hh{padding-top:calc(clamp(200px,55vw,280px) + 36px)!important}
+.ibg-hh{bottom:auto;height:calc(clamp(200px,55vw,280px) + 30px)}
+.ibg-hh::after{background:linear-gradient(180deg,rgba(42,15,61,0) 62%,#2A0F3D 100%)}}
+
 /* ==DARK-AUTO-START== */
 html[data-theme="dark"] body{color:#CDBEDD;background:#1A1024}
 html[data-theme="dark"] a{color:#C9AEEC}
@@ -1672,6 +1677,7 @@ html[data-theme="dark"] .hsd i{background:#C9A24A}
 @media (max-width:720px){html[data-theme="dark"] #hudba{background:#3D1656}html[data-theme="dark"] .ibg-hu{background:url(hudba-432-hz-spievajuca-misa-mobil-1400.webp) 79% 50%/cover no-repeat}html[data-theme="dark"] .ibg-hu::after{background:linear-gradient(180deg,rgba(61,22,86,0) 55%,#3D1656 100%)}html[data-theme="dark"] #info{background:#3D1656!important}html[data-theme="dark"] .ibg-cta{background:url(sila-myslienok-kurz-prace-s-mysliou-mobil-1400.webp) 80% 40%/cover no-repeat}html[data-theme="dark"] .ibg-cta::after{background:linear-gradient(180deg,rgba(61,22,86,0) 55%,#3D1656 100%)}}
 html[data-theme="dark"] .hmb{border-radius:999px;border:1px solid rgba(201,162,74,.55);background:#3D1656;color:#EBCF83}
 html[data-theme="dark"] .hmq i{border-radius:2px;background:#EBCF83}
+@media (max-width:720px){html[data-theme="dark"] .ibg-hh::after{background:linear-gradient(180deg,rgba(42,15,61,0) 62%,#2A0F3D 100%)}}
 html[data-theme="dark"] button.fl.thm{color:inherit}
 html[data-theme="dark"] .stb{border-radius:999px;border:1px solid rgba(201,162,74,.45);background:transparent;color:inherit}
 html[data-theme="dark"] .stb:hover{border-color:#C9A24A}
@@ -2249,6 +2255,7 @@ html[data-theme="beige"] .hmb{border-radius:999px;border:1px solid rgba(176,143,
 html[data-theme="beige"] .hmb:focus-visible{outline:2px solid #C8AE88;outline-offset:3px}
 html[data-theme="beige"] .hmq i{border-radius:2px;background:#EADBC2}
 @media (max-width:720px){html[data-theme="beige"] .hmb{box-shadow:0 6px 16px -10px rgba(120,98,82,.5)}}
+@media (max-width:720px){html[data-theme="beige"] .ibg-hh::after{background:linear-gradient(180deg,rgba(247,241,234,0) 62%,#E9DDCF 100%)}}
 html[data-theme="beige"] button.fl.thm{color:inherit}
 html[data-theme="beige"] .stb{border-radius:999px;border:1px solid rgba(176,143,104,.45);background:transparent;color:inherit}
 html[data-theme="beige"] .stb:hover{border-color:#C8AE88}
@@ -2906,6 +2913,7 @@ html[data-theme="dark"][data-style="beige"] .hmb{border-radius:999px;border:1px 
 html[data-theme="dark"][data-style="beige"] .hmb:focus-visible{outline:2px solid #C9A24A;outline-offset:3px}
 html[data-theme="dark"][data-style="beige"] .hmq i{border-radius:2px;background:#EBCF83}
 @media (max-width:720px){html[data-theme="dark"][data-style="beige"] .hmb{box-shadow:0 6px 16px -10px rgba(46,35,28,.5)}}
+@media (max-width:720px){html[data-theme="dark"][data-style="beige"] .ibg-hh::after{background:linear-gradient(180deg,rgba(46,35,28,0) 62%,#2E231C 100%)}}
 html[data-theme="dark"][data-style="beige"] body{color:#D3C5B7;background:#1D1612}
 html[data-theme="dark"][data-style="beige"] a{color:#D9BFA0}
 html[data-theme="dark"][data-style="beige"] a:hover{color:#F3ECE4}
@@ -3344,6 +3352,7 @@ html[data-theme="dark"][data-style="beige"] .hsd i{background:#C9A24A}
 @media (max-width:720px){html[data-theme="dark"][data-style="beige"] #hudba{background:#3E3027}html[data-theme="dark"][data-style="beige"] .ibg-hu{background:url(hudba-432-hz-spievajuca-misa-mobil-1400.webp) 79% 50%/cover no-repeat}html[data-theme="dark"][data-style="beige"] .ibg-hu::after{background:linear-gradient(180deg,rgba(62,48,39,0) 55%,#3E3027 100%)}html[data-theme="dark"][data-style="beige"] #info{background:#3E3027!important}html[data-theme="dark"][data-style="beige"] .ibg-cta{background:url(sila-myslienok-kurz-prace-s-mysliou-mobil-1400.webp) 80% 40%/cover no-repeat}html[data-theme="dark"][data-style="beige"] .ibg-cta::after{background:linear-gradient(180deg,rgba(62,48,39,0) 55%,#3E3027 100%)}}
 html[data-theme="dark"][data-style="beige"] .hmb{border-radius:999px;border:1px solid rgba(201,162,74,.55);background:#3E3027;color:#EBCF83}
 html[data-theme="dark"][data-style="beige"] .hmq i{border-radius:2px;background:#EBCF83}
+@media (max-width:720px){html[data-theme="dark"][data-style="beige"] .ibg-hh::after{background:linear-gradient(180deg,rgba(46,35,28,0) 62%,#2E231C 100%)}}
 html[data-theme="dark"][data-style="beige"] button.fl.thm{color:inherit}
 html[data-theme="dark"][data-style="beige"] .stb{border-radius:999px;border:1px solid rgba(201,162,74,.45);background:transparent;color:inherit}
 html[data-theme="dark"][data-style="beige"] .stb:hover{border-color:#C9A24A}
