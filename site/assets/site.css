@@ -1353,6 +1353,9 @@ html.cksv .hmb{display:none}
 @media (min-width:721px){.nwd{white-space:nowrap}}
 @media (max-width:720px){br.brd{display:none}}
 
+/* Domov – karty s otázkami bez veľkých písmen */
+.qk .rt p.hd{font-size:22px!important}
+
 /* ==DARK-AUTO-START== */
 html[data-theme="dark"] body{color:#CDBEDD;background:#1A1024}
 html[data-theme="dark"] a{color:#C9AEEC}
