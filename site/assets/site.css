@@ -1294,6 +1294,7 @@ html.cksv .hmb{display:none}
 
 
 
+
 /* ==DARK-AUTO-START== */
 html[data-theme="dark"] body{color:#CDBEDD;background:#1A1024}
 html[data-theme="dark"] a{color:#C9AEEC}
@@ -2357,7 +2358,9 @@ html[data-theme="beige"] [style*="background:#C9A24A"]{background:#DCC6A3!import
 html[data-theme="beige"] [style*="background:#F1E9F8"]{background:#F7F1EA!important}
 html[data-theme="beige"] [style*="background:#fff"]{background:#FFFFFF!important}
 html[data-theme="beige"] [style*="background:radial-gradient(120% 90% at 50% 35%,#F7F1FC 0%,#EDE3F7 60%,#E4D6F2 100%)"]{background:radial-gradient(120% 90% at 50% 35%,#FBF6EE 0%,#F3EADF 60%,#EADFD2 100%)!important}
+html[data-theme="beige"] [style*="background:radial-gradient(130% 120% at 78% 30%,#5A2380 0%,#3D1656 45%,#2A0F3D 100%)"]{background:radial-gradient(130% 120% at 78% 30%,#E4D6C6 0%,#EFE5D9 45%,#E9DDCF 100%)!important}
 html[data-theme="beige"] [style*="border-bottom:1px solid #E6DAF2"]{border-bottom:1px solid #E9DED2!important}
+html[data-theme="beige"] [style*="border-left:2px solid #C9A24A"]{border-left:2px solid #C8AE88!important}
 html[data-theme="beige"] [style*="border-top:1px solid #47216A"]{border-top:1px solid #DCCDBD!important}
 html[data-theme="beige"] [style*="border-top:1px solid #5A3380"]{border-top:1px solid #DCCDBD!important}
 html[data-theme="beige"] [style*="border-top:1px solid #D2BFE8"]{border-top:1px solid #E9DED2!important}
@@ -3511,6 +3514,7 @@ html[data-theme="dark"][data-style="beige"] .rqd button:focus-visible{outline:2p
 html[data-theme="dark"][data-style="beige"] [style*="background:#2A0F3D"]{background:#2E231C!important}
 html[data-theme="dark"][data-style="beige"] [style*="background:#3D1656"]{background:#3E3027!important}
 html[data-theme="dark"][data-style="beige"] [style*="background:#6B3FA0"]{background:#9C7E64!important}
+html[data-theme="dark"][data-style="beige"] [style*="background:radial-gradient(130% 120% at 78% 30%,#5A2380 0%,#3D1656 45%,#2A0F3D 100%)"]{background:radial-gradient(130% 120% at 78% 30%,#4E3C30 0%,#3E3027 45%,#2E231C 100%)!important}
 html[data-theme="dark"][data-style="beige"] [style*="border-bottom:1px solid #E6DAF2"]{border-bottom:1px solid #E9DED2!important}
 html[data-theme="dark"][data-style="beige"] [style*="border-top:1px solid #47216A"]{border-top:1px solid #5A4636!important}
 html[data-theme="dark"][data-style="beige"] [style*="border-top:1px solid #5A3380"]{border-top:1px solid #6A5242!important}
