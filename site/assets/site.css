@@ -1610,3 +1610,5 @@ html{transition:none}
 html[data-theme="dark"] img[src*="nada-cicakova"]{filter:brightness(.8) contrast(.92) saturate(.88)}
 html[data-theme="dark"] [style*="border-radius:240px 240px 0 0"]{border-color:rgba(201,174,236,.22)!important}
 html[data-theme="dark"] img.pq[src*="nada-cicakova"]{filter:brightness(.74) contrast(.94) saturate(.9)}
+html[data-theme="dark"] .hds{background:rgba(45,17,66,.96)!important}
+html[data-theme="dark"] #hore{background:#2A0F3D!important}
