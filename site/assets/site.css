@@ -1326,11 +1326,16 @@ html.cksv .hmb{display:none}
 .vgs{padding-bottom:0!important}
 
 /* Objednať konzultáciu – vzdušnejšie tlačidlo */
-.pgl .btn{letter-spacing:.035em;word-spacing:.18em;gap:14px}
-.pgl .btn .nw{letter-spacing:.06em;word-spacing:.22em}
+.pgl .btn{font-size:17px!important;min-height:54px!important;padding:0 28px!important;gap:10px}
+.pgl .btn .nw{margin-left:.3em}
+@media (max-width:720px){.pgl .btn{font-size:15.5px!important;min-height:50px!important;padding:0 20px!important}.pgl .btn .nw{margin-left:0}}
+@media (min-width:380px) and (max-width:720px){.pgl .btn .nw{margin-left:.3em}}
 
 
 @media (max-width:370px){.pgl .pghc p br{display:none}}
+
+
+
 
 
 /* ==DARK-AUTO-START== */
