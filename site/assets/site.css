@@ -947,3 +947,6 @@ html:has(.cd2 .zx:checked){overflow:hidden}
 .vbi .im{aspect-ratio:3/2}
 }
 @media (max-width:520px){.vbc{flex-basis:74%}}
+.akf{aspect-ratio:3/4!important;object-position:center 55%!important;max-width:none!important}
+@media (min-width:901px){.akw{position:sticky;top:110px}}
+@media (max-width:900px){.akf{aspect-ratio:4/3!important;object-position:center 65%!important}}
