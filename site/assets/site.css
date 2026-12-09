@@ -1146,6 +1146,7 @@ html[data-theme="dark"] body{background:var(--dk-bg);color:var(--dk-tx)}
 
 
 
+
 /* ==DARK-AUTO-START== */
 html[data-theme="dark"] body{color:#CDBEDD;background:#1A1024}
 html[data-theme="dark"] a{color:#C9AEEC}
@@ -2228,6 +2229,8 @@ html[data-theme="beige"] .ibg-cta .im{object-position:80% 35%}
 html[data-theme="beige"] .ibg-cta::after{background:linear-gradient(180deg,rgba(228,214,198,0) 60%,#E4D6C6 100%)}
 html[data-theme="beige"] .ibg-gb::after{background:linear-gradient(180deg,rgba(239,229,217,.88) 0%,rgba(239,229,217,.68) 50%,rgba(239,229,217,.08) 100%)}
 }
+/* Komunikácia – na mobile priateľky v strede obrázka */
+@media (max-width:720px){.ob.obx .obi[src*="okruh-komunikacia"]{height:88vw;object-position:94% 0%}}
 /* ==BDARK-AUTO-START== */
 html[data-theme="dark"][data-style="beige"] body{color:#4A3560;background:#F8F5FC}
 html[data-theme="dark"][data-style="beige"] a{color:#9C7E64}
