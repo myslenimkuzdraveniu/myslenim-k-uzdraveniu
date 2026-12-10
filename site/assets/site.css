@@ -1364,6 +1364,20 @@ html.cksv .hmb{display:none}
 
 
 
+/* Pätička – zdieľanie stránky */
+.fsh{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.fsh .fshl{margin:0}
+.fshb{position:relative;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px}
+.fshb .fs{width:44px;height:44px;padding:0;margin:0;box-sizing:border-box;vertical-align:middle;cursor:pointer;font:inherit;line-height:1;-webkit-appearance:none;appearance:none}
+@media (max-width:480px){.fshb{gap:8px}.fshb .fs{width:40px;height:40px}}
+.fshb .fs svg{width:18px;height:18px}
+.fshb .fs[hidden]{display:none}
+.fshm{display:none!important}
+@media (hover:none) and (pointer:coarse){.fshm{display:inline-flex!important}}
+.fshok{position:absolute;left:50%;top:calc(100% + 8px);transform:translateX(-50%);font-family:Lato,system-ui,sans-serif;font-size:13px;font-weight:700;white-space:nowrap;color:#D4B25E;opacity:0;transition:opacity .2s;pointer-events:none}
+.fshok.on{opacity:1}
+
+
 /* ==DARK-AUTO-START== */
 html[data-theme="dark"] body{color:#CDBEDD;background:#1A1024}
 html[data-theme="dark"] a{color:#C9AEEC}
@@ -1823,6 +1837,7 @@ html[data-theme="dark"] .vbq .vq1 em{color:#C9A24A}
 html[data-theme="dark"] .vbq p.vq2{color:#C9AEEC}
 html[data-theme="dark"] .vbq p.vqa{color:#C9A24A}
 html[data-theme="dark"] .vbq p.vqa::before,html[data-theme="dark"] .vbq p.vqa::after{background:currentColor}
+html[data-theme="dark"] .fshok{color:#D4B25E}
 html[data-theme="dark"] button.fl.thm{color:inherit}
 html[data-theme="dark"] .stb{border-radius:999px;border:1px solid rgba(201,162,74,.45);background:transparent;color:inherit}
 html[data-theme="dark"] .stb:hover{border-color:#C9A24A}
@@ -1873,6 +1888,7 @@ html[data-theme="beige"] body .qct cite{color:#75573E;text-shadow:0 0 12px rgba(
 html[data-theme="beige"] body .qct cite::before{background:#A9875F;box-shadow:0 0 6px rgba(247,241,234,.9)}
 
 html[data-theme="beige"] body .vbq p.vq2{color:#7A6A60}
+html[data-theme="beige"] body .fshok{color:#75573E}
 /* ==BEIGE-AUTO-START== */
 html[data-theme="beige"] body{color:#7A6A60;background:#FDFBF8}
 html[data-theme="beige"] a{color:#8E6F52}
@@ -2429,6 +2445,7 @@ html[data-theme="beige"] .vbq .vq1 em{color:#8E6F52}
 html[data-theme="beige"] .vbq p.vq2{color:#8E6F52}
 html[data-theme="beige"] .vbq p.vqa{color:#8E6F52}
 html[data-theme="beige"] .vbq p.vqa::before,html[data-theme="beige"] .vbq p.vqa::after{background:currentColor}
+html[data-theme="beige"] .fshok{color:#8E6F52}
 html[data-theme="beige"] button.fl.thm{color:inherit}
 html[data-theme="beige"] .stb{border-radius:999px;border:1px solid rgba(176,143,104,.45);background:transparent;color:inherit}
 html[data-theme="beige"] .stb:hover{border-color:#C8AE88}
@@ -3138,6 +3155,7 @@ html[data-theme="dark"][data-style="beige"] .vbq .vq1 em{color:#C9A24A}
 html[data-theme="dark"][data-style="beige"] .vbq p.vq2{color:#9C7E64}
 html[data-theme="dark"][data-style="beige"] .vbq p.vqa{color:#C9A24A}
 html[data-theme="dark"][data-style="beige"] .vbq p.vqa::before,html[data-theme="dark"][data-style="beige"] .vbq p.vqa::after{background:currentColor}
+html[data-theme="dark"][data-style="beige"] .fshok{color:#D4B25E}
 html[data-theme="dark"][data-style="beige"] body{color:#D3C5B7;background:#1D1612}
 html[data-theme="dark"][data-style="beige"] a{color:#D9BFA0}
 html[data-theme="dark"][data-style="beige"] a:hover{color:#F3ECE4}
@@ -3596,6 +3614,7 @@ html[data-theme="dark"][data-style="beige"] .vbq .vq1 em{color:#C9A24A}
 html[data-theme="dark"][data-style="beige"] .vbq p.vq2{color:#D9BFA0}
 html[data-theme="dark"][data-style="beige"] .vbq p.vqa{color:#C9A24A}
 html[data-theme="dark"][data-style="beige"] .vbq p.vqa::before,html[data-theme="dark"][data-style="beige"] .vbq p.vqa::after{background:currentColor}
+html[data-theme="dark"][data-style="beige"] .fshok{color:#D4B25E}
 html[data-theme="dark"][data-style="beige"] button.fl.thm{color:inherit}
 html[data-theme="dark"][data-style="beige"] .stb{border-radius:999px;border:1px solid rgba(201,162,74,.45);background:transparent;color:inherit}
 html[data-theme="dark"][data-style="beige"] .stb:hover{border-color:#C9A24A}

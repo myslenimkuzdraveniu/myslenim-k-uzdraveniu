@@ -90,3 +90,16 @@ document.addEventListener('toggle',function(e){
   var c=t.closest('.card,.tq')||t.parentElement,hd=document.querySelector('.hds'),h=hd?hd.getBoundingClientRect().bottom:0,r=c.getBoundingClientRect();
   if(r.top<h+8){var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;window.scrollTo({top:window.scrollY+r.top-Math.max(h,0)-16,behavior:rm?'auto':'smooth'})}
 },true);
+
+/* ---------- Zdieľanie stránky v pätičke ---------- */
+(function(){
+  var d=document,b=d.querySelector('.fshb');if(!b)return;
+  var url=b.getAttribute('data-url')||location.href,title=b.getAttribute('data-title')||d.title,ok=b.querySelector('.fshok'),n=b.querySelector('.fshn'),t;
+  function say(m){if(!ok)return;ok.textContent=m;ok.classList.add('on');clearTimeout(t);t=setTimeout(function(){ok.classList.remove('on')},2200)}
+  if(n&&navigator.share){n.hidden=false;n.addEventListener('click',function(){navigator.share({title:title,text:title,url:url}).catch(function(){})})}
+  var c=b.querySelector('.fshc');
+  if(c)c.addEventListener('click',function(){
+    function fb(){var a=d.createElement('textarea');a.value=url;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';d.body.appendChild(a);a.select();try{d.execCommand('copy');say('Odkaz je skopírovaný')}catch(e){say(url)}d.body.removeChild(a)}
+    if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(url).then(function(){say('Odkaz je skopírovaný')},fb);else fb();
+  });
+})();
