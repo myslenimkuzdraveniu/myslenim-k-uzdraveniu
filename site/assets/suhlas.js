@@ -18,7 +18,7 @@ function showBar(){
   if(!bar){
     bar=d.createElement('div');bar.className='cks';bar.setAttribute('role','dialog');bar.setAttribute('aria-labelledby','cksT');bar.setAttribute('aria-describedby','cksD');
     bar.innerHTML='<p class="ckst" id="cksT">Hudba, videá a cookies</p>'+
-      '<p class="cksd" id="cksD">Hudba na pozadí a videá na tomto webe sa prehrávajú cez YouTube (Google Ireland Limited). Ak súhlasíte, YouTube sa načíta, hudba sa spustí a YouTube môže do vášho zariadenia uložiť cookies a spracúvať vašu IP adresu. Bez súhlasu web funguje bežne, len bez hudby a vložených videí. Voľbu môžete kedykoľvek zmeniť v päte stránky cez „Nastavenia cookies“. <a href="'+privUrl()+'">Viac informácií</a></p>'+
+      '<p class="cksd" id="cksD">Hudba na pozadí a videá na tomto webe sa prehrávajú cez YouTube (Google Ireland Limited). Ak súhlasíš, YouTube sa načíta, hudba sa spustí a YouTube môže do tvojho zariadenia uložiť cookies a spracúvať tvoju IP adresu. Bez súhlasu web funguje bežne, len bez hudby a vložených videí. Voľbu môžeš kedykoľvek zmeniť v päte stránky cez „Nastavenia cookies“. <a href="'+privUrl()+'">Viac informácií</a></p>'+
       '<div class="cksb"><button type="button" class="ckb" data-v="0">Odmietnuť</button><button type="button" class="ckb" data-v="1">Súhlasím</button></div>';
     bar.addEventListener('click',function(e){var t=e.target.closest('.ckb');if(!t)return;decide(t.getAttribute('data-v')==='1')});
     d.body.appendChild(bar);
