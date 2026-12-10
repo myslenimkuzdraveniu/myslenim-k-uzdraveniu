@@ -1387,6 +1387,8 @@ html.cksv .hmb{display:none}
 .rt.ar .arq cite{font-style:normal;font-size:15px;letter-spacing:.04em;color:#8A6A1F}
 .rt.ar .ars{font-family:'Playfair Display',Georgia,serif;font-style:italic;margin-top:28px}
 
+.rt.ar .ld+*{clear:left}
+
 /* ==DARK-AUTO-START== */
 html[data-theme="dark"] body{color:#CDBEDD;background:#1A1024}
 html[data-theme="dark"] a{color:#C9AEEC}
