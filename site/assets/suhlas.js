@@ -103,3 +103,14 @@ document.addEventListener('toggle',function(e){
     if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(url).then(function(){say('Odkaz je skopírovaný')},fb);else fb();
   });
 })();
+
+/* ---------- Návrat z článku: myšlienky sa otvoria na karte článku ---------- */
+(function(){
+  var d=document,id=decodeURIComponent((location.hash||'').slice(1));
+  if(!id)return;var c=d.getElementById(id);
+  if(!c||!c.matches||!c.matches('a.mc'))return;
+  if('scrollRestoration' in history)history.scrollRestoration='manual';
+  function go(){var hd=d.querySelector('.hds'),h=hd?Math.max(hd.getBoundingClientRect().bottom,0):0,r=c.getBoundingClientRect();window.scrollTo({top:window.scrollY+r.top-h-16,behavior:'auto'})}
+  function bl(){if(d.activeElement===c)c.blur()}
+  go();bl();window.addEventListener('load',function(){go();bl()});setTimeout(go,300);
+})();
